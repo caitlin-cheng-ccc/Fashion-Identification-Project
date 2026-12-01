@@ -7,6 +7,7 @@ import torch.nn as nn
 from torchvision import transforms
 from torch.utils.data import DataLoader, Dataset
 from PIL import Image
+from sklearn.metrics import f1_score
 
 def read_records(annotations):
     "Read Fashionpedia json and take the images' category and attribute ids"
@@ -182,11 +183,20 @@ def train(args):
         print(f"Epoch {epoch+1}/{args.epochs}, Training Loss: {total_loss:.4f}")
         model.eval()
         val_loss = 0.0
+        cat_preds, cat_true, att_preds, att_true = [], [], [], []
         with torch.no_grad():
             for images, categories, attributes in val_loader:
                 loss = compute_loss(model, images, categories, attributes, loss_function, device)
                 val_loss += loss.item()
+                category_logits, attribute_logits = model(images.to(device))
+                cat_preds.append((torch.sigmoid(category_logits) >= 0.5).int().cpu())
+                att_preds.append((torch.sigmoid(attribute_logits) >= 0.5).int().cpu())
+                cat_true.append(categories.int())
+                att_true.append(attributes.int())
         val_loss /= len(val_loader)
+        category_f1 = f1_score(torch.cat(cat_true), torch.cat(cat_preds), average="macro", zero_division=0)
+        attribute_f1 = f1_score(torch.cat(att_true), torch.cat(att_preds), average="macro", zero_division=0)
+        print(f"Epoch {epoch+1}/{args.epochs},Category macro-F1: {category_f1:.4f}, Attribute macro-F1: {attribute_f1:.4f}")
         if val_loss < best_loss:
             best_loss = val_loss
             torch.save({
