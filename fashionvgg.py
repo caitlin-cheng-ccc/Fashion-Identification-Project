@@ -9,15 +9,42 @@ from torch.utils.data import DataLoader, Dataset
 from PIL import Image
 from sklearn.metrics import f1_score
 
+GARMENT_PARTS = {
+    "hood": "upper",
+    "collar": "upper",
+    "lapel": "upper",
+    "epaulette": "upper",
+    "sleeve": "upper",
+    "pocket": "any",
+    "neckline": "upper",
+    "buckle": "any",
+    "zipper": "any",
+    "applique": "any",
+    "bead": "any",
+    "bow": "any",
+    "flower": "any",
+    "fringe": "any",
+    "ribbon": "any",
+    "rivet": "any",
+    "ruffle": "any",
+    "sequin": "any",
+    "tassel": "any",
+}
+
+UPPER_BODY_GARMENTS = { "shirt, blouse", "top, t-shirt, sweatshirt", "sweater", "cardigan", "jacket", "vest", "coat", "dress", "jumpsuit", "cape"}
 def read_records(annotations):
     "Read Fashionpedia json and take the images' category and attribute ids"
     with open(annotations, "r", encoding="utf-8") as f:
         data = json.load(f)
     category_to_index = {}
     category_names = []
-    for index, category in enumerate(data["categories"]):
-        category_to_index[int(category["id"])] = index
-        category_names.append(category["name"].replace("_", " ").lower())
+    part_names = {}
+    for category in data["categories"]:
+        if category["name"].replace("_", " ").lower() in GARMENT_PARTS:
+            part_names[int(category["id"])] = category["name"].replace("_", " ").lower()
+        else:
+            category_to_index[int(category["id"])] = len(category_names)
+            category_names.append(category["name"].replace("_", " ").lower())
 
     attribute_to_index = {}
     attribute_names = []
@@ -25,37 +52,63 @@ def read_records(annotations):
         attribute_to_index[int(attribute["id"])] = index
         attribute_names.append(attribute["name"].replace("_", " ").lower())
 
-    categories_per_image = {}
-    attributes_per_image = {}
+    file_names = {}
     for image in data["images"]:
-        image_id = int(image["id"])
-        categories_per_image[image_id] = set()
-        attributes_per_image[image_id] = set()
+        file_names[int(image["id"])] = image["file_name"]
+        
+    garments_per_image = {}
+    parts_per_image = {}
+    for image_id in file_names:
+        garments_per_image[image_id] = []
+        parts_per_image[image_id] = []
     for annotation in data["annotations"]:
         image_id = int(annotation["image_id"])
-        categories_per_image[image_id].add(int(annotation["category_id"]))
-        for attribute_id in annotation.get("attribute_ids", []):
-            attributes_per_image[image_id].add(int(attribute_id))
-
+        if int(annotation["category_id"]) in part_names:
+            parts_per_image[image_id].append(annotation)
+        else:
+            garments_per_image[image_id].append(annotation)
+        
     records = []
-    for image in data["images"]:
-        records.append({
-            "file_name": image["file_name"],
-            "category_ids": categories_per_image[int(image["id"])],
-            "attribute_ids": attributes_per_image[int(image["id"])],
-        })
+    for image_id, garments in garments_per_image.items():
+        for garment in garments:
+            x, y, width, height = garment["bbox"]
+            if width < 16 or height < 16:
+                continue
+            attribute_ids = set()
+            for attribute_id in garment.get("attribute_ids", []):
+                attribute_ids.add(int(attribute_id))
+                
+            garment_name = category_names[category_to_index[int(garment["category_id"])]]
+            for part in parts_per_image[image_id]:
+                part_name = part_names[int(part["category_id"])]
+                if GARMENT_PARTS[part_name] == "upper" and garment_name not in UPPER_BODY_GARMENTS:
+                    continue
+                part_x, part_y, part_width, part_height = part["bbox"]
+                middle_x = part_x + part_width / 2
+                middle_y = part_y + part_height / 2
+                if x <= middle_x <= x + width and y <= middle_y <= y + height:
+                    for attribute_id in part.get("attribute_ids", []):
+                        attribute_ids.add(int(attribute_id))
+
+            records.append({
+                "file_name": file_names[image_id],
+                "bbox": [x, y, width, height],
+                "category_id": int(garment["category_id"]),
+                "attribute_ids": attribute_ids,
+            })
 
     return records, category_to_index, attribute_to_index, category_names, attribute_names
 
 class FashionDataset(Dataset):
     def __init__(self, records: list[dict[str, set[int]]], images_dir: Path,
                  category_to_index: dict[int, int], attribute_to_index: dict[int, int],
-                 transform):
+                 transform, training):
         self.records = records
         self.images_dir = images_dir
         self.category_to_index = category_to_index
         self.attribute_to_index = attribute_to_index
         self.transform = transform
+        self.training = training
 
     def __len__(self):
         return len(self.records)
@@ -63,13 +116,22 @@ class FashionDataset(Dataset):
     def __getitem__(self, idx):
         record = self.records[idx]
         image_path = self.images_dir / record["file_name"]
+        x, y, width, height = record["bbox"]
+        if self.training:
+            padding = random.uniform(0.0, 0.10)
+        else:
+            padding = 0.05
         with Image.open(image_path) as source:
-            image = source.convert("RGB")
+            image_width, image_height = source.size
+            left = max(0, x - width * padding)
+            top = max(0, y - height * padding)
+            right = min(image_width, x + width * (1 + padding))
+            bottom = min(image_height, y + height * (1 + padding))
+            image = source.crop((int(left), int(top), int(right), int(bottom))).convert("RGB")
         image = self.transform(image)
         categories = torch.zeros(len(self.category_to_index))
         attributes = torch.zeros(len(self.attribute_to_index))
-        for category_id in record["category_ids"]:
-            categories[self.category_to_index[category_id]] = 1.0
+        categories[self.category_to_index[record["category_id"]]] = 1.0
         for attribute_id in record["attribute_ids"]:
             attributes[self.attribute_to_index[attribute_id]] = 1.0
         return image, categories, attributes
@@ -154,16 +216,31 @@ def train(args):
     random.seed(args.seed)
     torch.manual_seed(args.seed)
     device = pick_device(args.cpu)
+    print(f"Using device: {device}")
     records, category_map, attribute_map, category_names, attribute_names = read_records(args.annotations)
+    print(f"{len(category_names)} garment categories, {len(attribute_names)} attributes")
+    print("Garment categories:", "; ".join(category_names))
     
-    random.shuffle(records)
-    validation_count = max(1, int(len(records) * args.validation_fraction))
-    validation_records = records[:validation_count]
-    training_records = records[validation_count:]
+    file_names = set()
+    for record in records:
+        file_names.add(record["file_name"])
+    file_names = sorted(file_names)
+    random.shuffle(file_names)
+    validation_count = max(1, int(len(file_names) * args.validation_fraction))
+    validation_files = set(file_names[:validation_count])
+
+    training_records = []
+    validation_records = []
+    for record in records:
+        if record["file_name"] in validation_files:
+            validation_records.append(record)
+        else:
+            training_records.append(record)
     if len(training_records) == 0:
         raise ValueError("No training records available after split.")
-    train_dataset = FashionDataset(training_records, args.images, category_map, attribute_map, transform=make_transforms(args.image_size, training=True))
-    val_dataset = FashionDataset(validation_records, args.images, category_map, attribute_map, transform=make_transforms(args.image_size, training=False))
+    print(f"{len(training_records)} training garments, {len(validation_records)} validation garments")
+    train_dataset = FashionDataset(training_records, args.images, category_map, attribute_map, transform=make_transforms(args.image_size, training=True), training=True)
+    val_dataset = FashionDataset(validation_records, args.images, category_map, attribute_map, transform=make_transforms(args.image_size, training=False), training=False)
     train_loader = torch.utils.data.DataLoader(train_dataset, batch_size=args.batch_size, shuffle=True, num_workers=args.workers)
     val_loader = torch.utils.data.DataLoader(val_dataset, batch_size=args.batch_size, shuffle=False, num_workers=args.workers)
     model = VGGClassifier(num_categories=len(category_names), num_attributes=len(attribute_names), variant=args.variant).to(device)
