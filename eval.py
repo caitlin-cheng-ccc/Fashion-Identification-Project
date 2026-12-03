@@ -4,8 +4,12 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 from sklearn.metrics import f1_score, multilabel_confusion_matrix
-from vgg_fashion import FashionDataset, VGGClassifier, make_transforms, pick_device, read_records
+from fashionvgg import FashionDataset, VGGClassifier, make_transforms, pick_device, read_records
 
+CHECKPOINT = "vgg_fashion.pt"
+TEST_IMAGES = "data/test/images/test"
+TEST_ANNOTATIONS = "data/test/instances_attributes_val2020.json"
+TRAIN_ANNOTATIONS = "data/train/instances_attributes_train2020.json"
 CHECKPOINT = "vgg_fashion.pt"
 TEST_IMAGES = "images/test"
 TEST_ANNOTATIONS = "instances_attributes_val2020.json"
