@@ -1,9 +1,10 @@
 import argparse
+import json
+
 import torch
-from huggingface_hub import hf_hub_download
-from PIL import Image, ImageDraw
+from PIL import Image
+
 from fashionvgg import VGGClassifier, make_transforms, pick_device
-from ultralytics import YOLO
 
 # Classes that are considered uninformative for clothing description
 BORING_CLASSES = { "symmetrical", "no non-textile material", "no special manufacturing technique",
@@ -59,7 +60,7 @@ def closest_color(rgb):
 
 def find_color_of_clothes(image):
     width, height = image.size
-    crop_out_background = image.crop((width // 4, height // 4, 3 * width // 4, 3 * height // 4))
+    crop_out_background = image.crop((width // 4, height // 4, width - width // 4, height - height // 4))
     crop_out_background = crop_out_background.resize((50, 50))  # fewer pixels, so it's faster
 
     # Reduce the picture to 5 colors, then find the one that covers the most pixels.
@@ -86,67 +87,94 @@ def make_sentence(garment, color, details):
         sentence += f" Details: {join_words(details)}."
     return sentence
 
+def garment_regions(image, weights, device):
+    if weights is None:
+        yield (0, 0, image.width, image.height), None
+        return
+
+    from ultralytics import YOLO
+
+    detector = YOLO(weights)
+    result = detector.predict(image, device=str(device), verbose=False)[0]
+    if not YOLO_TO_GARMENT.keys() & set(result.names.values()):
+        raise ValueError("YOLO weights do not use any of the expected clothing labels.")
+
+    for box in result.boxes:
+        label = result.names[int(box.cls.item())]
+        if label not in YOLO_TO_GARMENT:
+            continue
+        left, top, right, bottom = map(int, box.xyxy[0].tolist())
+        bbox = (max(0, left), max(0, top), min(image.width, right), min(image.height, bottom))
+        if bbox[2] - bbox[0] >= 2 and bbox[3] - bbox[1] >= 2:
+            yield bbox, YOLO_TO_GARMENT[label]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--checkpoint", required=True)
     parser.add_argument("--image", required=True)
-    parser.add_argument("--threshold", type=float, default=0.5)
+    parser.add_argument("--yolo-weights", help="Clothing detector weights for full outfit photos")
+    parser.add_argument("--threshold", type=float, default=0.5, help="Minimum attribute score")
+    parser.add_argument("--json", action="store_true", help="Output garment predictions as JSON")
     parser.add_argument("--cpu", action="store_true")
     args = parser.parse_args()
 
     device = pick_device(args.cpu)
-    
     checkpoint = torch.load(args.checkpoint, map_location=device, weights_only=False)
     category_names = checkpoint["category_names"]
     attribute_names = checkpoint["attribute_names"]
-    model = VGGClassifier(num_categories=len(category_names),
-                          num_attributes=len(attribute_names),
-                          variant=checkpoint["variant"])
+    model = VGGClassifier(len(category_names), len(attribute_names), variant=checkpoint["variant"])
     model.load_state_dict(checkpoint["model_state_dict"])
     model.to(device)
     model.eval()
-    
+
     with Image.open(args.image) as source:
         image = source.convert("RGB")
     transform = make_transforms(checkpoint["image_size"], training=False)
-    batch = transform(image).unsqueeze(0).to(device)  # a batch of 1 image
-    with torch.no_grad():
-        category_logits, attribute_logits = model(batch)
-        
-    category_probabilities = torch.sigmoid(category_logits)[0].tolist()
-    attribute_probabilities = torch.sigmoid(attribute_logits)[0].tolist()
-    
-    garments = []
-    for name, probability in zip(category_names, category_probabilities):
-        if name not in GARMENT_CLASSES:
-            garments.append((probability, name))
-    garments.sort(reverse=True)  # highest probability first
-    best_probability, best_garment = garments[0]
-    
-    details = []
-    for name, probability in zip(attribute_names, attribute_probabilities):
-        if probability >= args.threshold and name not in BORING_CLASSES:
-            details.append((probability, name))
-    details.sort(reverse=True)  # most sure first
+    predictions = []
+    for bbox, allowed_categories in garment_regions(image, args.yolo_weights, device):
+        candidates = [
+            index for index, name in enumerate(category_names)
+            if allowed_categories is None or name in allowed_categories
+        ]
+        if not candidates:
+            continue
 
-    detail_names = []
-    for probability, name in details:
-        detail_names.append(name)
-    
-    color = find_color_of_clothes(image)
-    
-    print(make_sentence(short_name(best_garment), color, detail_names))
-    print()
-    print("How sure the model is:")
-    print(f"  garment: {best_garment} ({best_probability:.2f})")
-    if best_probability < 0.5:
-        print("  (the model is not very sure what garment this is)")
-    print("  other possible garments:")
-    for probability, name in garments[1:3]:
-        print(f"    {name} ({probability:.2f})")
-    print("  details:")
-    for probability, name in details:
-        print(f"    {name} ({probability:.2f})")
+        crop = image.crop(bbox)
+        batch = transform(crop).unsqueeze(0).to(device)
+        with torch.no_grad():
+            category_logits, attribute_logits = model(batch)
+
+        category_scores = category_logits.sigmoid()[0].tolist()
+        attribute_scores = attribute_logits.sigmoid()[0].tolist()
+        best_index = max(candidates, key=category_scores.__getitem__)
+        attributes = [
+            name for name, score in sorted(
+                zip(attribute_names, attribute_scores), key=lambda pair: pair[1], reverse=True
+            )
+            if score >= args.threshold and name not in BORING_CLASSES
+        ]
+        predictions.append({
+            "bbox": list(bbox),
+            "category": category_names[best_index],
+            "category_score": category_scores[best_index],
+            "color": find_color_of_clothes(crop),
+            "attributes": attributes,
+        })
+
+    for prediction in predictions:
+        prediction["sentence"] = make_sentence(
+            short_name(prediction["category"]), prediction["color"], prediction["attributes"]
+        )
+
+    if args.json:
+        print(json.dumps(predictions, indent=2))
+    elif predictions:
+        for prediction in predictions:
+            print(prediction["sentence"])
+    else:
+        print("No supported garments detected.")
+
 
 if __name__ == "__main__":
     main()
