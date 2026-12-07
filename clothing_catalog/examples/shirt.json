@@ -1,0 +1,56 @@
+{
+  "input": "clothing_catalog/images/blue-plaid-shirt.jpg",
+  "garment": {
+    "bbox": [
+      0,
+      0,
+      2280,
+      2088
+    ],
+    "category": "shirt, blouse",
+    "category_score": 0.5502702593803406,
+    "color": "beige",
+    "attributes": [
+      "set-in sleeve",
+      "single breasted",
+      "wrist-length"
+    ],
+    "sentence": "This shirt is beige. Details: set-in sleeve, single breasted and wrist-length.",
+    "number": 1
+  },
+  "recommendations": [
+    {
+      "image": "clothing_catalog/images/black-long-skirt.jpg",
+      "category": "skirt",
+      "color": "black",
+      "attributes": [],
+      "description": "This skirt is black.",
+      "reasons": [
+        "Pairs shirt with skirt.",
+        "Black works as a neutral in this pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/blue-floral-skirt.jpg",
+      "category": "skirt",
+      "color": "light blue",
+      "attributes": [],
+      "description": "This skirt is light blue.",
+      "reasons": [
+        "Pairs shirt with skirt.",
+        "Beige works as a neutral in this pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/charcoal-trousers.jpg",
+      "category": "pants",
+      "color": "dark gray",
+      "attributes": [],
+      "description": "These pants are dark gray.",
+      "reasons": [
+        "Pairs shirt with pants.",
+        "Dark gray works as a neutral in this pairing."
+      ]
+    }
+  ]
+}

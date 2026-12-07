@@ -1,0 +1,66 @@
+{
+  "input": "clothing_catalog/images/pink-and-gold-dress.jpg",
+  "garment": {
+    "bbox": [
+      0,
+      0,
+      1441,
+      2844
+    ],
+    "category": "dress",
+    "category_score": 0.7153264880180359,
+    "color": "pink",
+    "attributes": [
+      "short (length)",
+      "set-in sleeve"
+    ],
+    "sentence": "This dress is pink. Details: short (length) and set-in sleeve.",
+    "number": 1
+  },
+  "recommendations": [
+    {
+      "image": "clothing_catalog/images/olive-tailored-jacket.jpg",
+      "category": "jacket",
+      "color": "olive",
+      "attributes": [
+        "wrist-length",
+        "plain (pattern)",
+        "set-in sleeve",
+        "zip-up"
+      ],
+      "description": "This jacket is olive. Details: wrist-length, plain (pattern), set-in sleeve and zip-up.",
+      "reasons": [
+        "Pairs dress with jacket.",
+        "Pink and olive are a preferred color pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/black-red-trim-coat.jpg",
+      "category": "coat",
+      "color": "black",
+      "attributes": [
+        "wrist-length",
+        "set-in sleeve",
+        "plain (pattern)"
+      ],
+      "description": "This coat is black. Details: wrist-length, set-in sleeve and plain (pattern).",
+      "reasons": [
+        "Pairs dress with coat.",
+        "Black works as a neutral in this pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/black-waistcoat.jpg",
+      "category": "vest",
+      "color": "black",
+      "attributes": [
+        "single breasted"
+      ],
+      "description": "This vest is black. Details: single breasted.",
+      "reasons": [
+        "Pairs dress with vest.",
+        "Black works as a neutral in this pairing."
+      ]
+    }
+  ]
+}

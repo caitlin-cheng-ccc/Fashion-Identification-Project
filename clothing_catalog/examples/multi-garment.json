@@ -1,0 +1,157 @@
+{
+  "input": "f1d46cf:runway_images/runway_004.jpg",
+  "garments": [
+    {
+      "bbox": [
+        297,
+        241,
+        619,
+        746
+      ],
+      "category": "shirt, blouse",
+      "category_score": 0.2702009379863739,
+      "color": "white",
+      "attributes": [
+        "plain (pattern)",
+        "set-in sleeve",
+        "wrist-length"
+      ],
+      "sentence": "This shirt is white. Details: plain (pattern), set-in sleeve and wrist-length.",
+      "number": 1
+    },
+    {
+      "bbox": [
+        363,
+        674,
+        586,
+        975
+      ],
+      "category": "shorts",
+      "category_score": 0.9779366850852966,
+      "color": "light gray",
+      "attributes": [
+        "plain (pattern)",
+        "mini (length)",
+        "regular (fit)"
+      ],
+      "sentence": "These shorts are light gray. Details: plain (pattern), mini (length) and regular (fit).",
+      "number": 2
+    }
+  ],
+  "selections": [
+    {
+      "garment": {
+        "bbox": [
+          297,
+          241,
+          619,
+          746
+        ],
+        "category": "shirt, blouse",
+        "category_score": 0.2702009379863739,
+        "color": "white",
+        "attributes": [
+          "plain (pattern)",
+          "set-in sleeve",
+          "wrist-length"
+        ],
+        "sentence": "This shirt is white. Details: plain (pattern), set-in sleeve and wrist-length.",
+        "number": 1
+      },
+      "recommendations": [
+        {
+          "image": "clothing_catalog/images/black-long-skirt.jpg",
+          "category": "skirt",
+          "color": "black",
+          "attributes": [],
+          "description": "This skirt is black.",
+          "reasons": [
+            "Pairs shirt with skirt.",
+            "Black works as a neutral in this pairing."
+          ]
+        },
+        {
+          "image": "clothing_catalog/images/blue-floral-skirt.jpg",
+          "category": "skirt",
+          "color": "light blue",
+          "attributes": [],
+          "description": "This skirt is light blue.",
+          "reasons": [
+            "Pairs shirt with skirt.",
+            "White works as a neutral in this pairing."
+          ]
+        },
+        {
+          "image": "clothing_catalog/images/charcoal-trousers.jpg",
+          "category": "pants",
+          "color": "dark gray",
+          "attributes": [],
+          "description": "These pants are dark gray.",
+          "reasons": [
+            "Pairs shirt with pants.",
+            "Dark gray works as a neutral in this pairing."
+          ]
+        }
+      ]
+    },
+    {
+      "garment": {
+        "bbox": [
+          363,
+          674,
+          586,
+          975
+        ],
+        "category": "shorts",
+        "category_score": 0.9779366850852966,
+        "color": "light gray",
+        "attributes": [
+          "plain (pattern)",
+          "mini (length)",
+          "regular (fit)"
+        ],
+        "sentence": "These shorts are light gray. Details: plain (pattern), mini (length) and regular (fit).",
+        "number": 2
+      },
+      "recommendations": [
+        {
+          "image": "clothing_catalog/images/black-knit-sweater.jpg",
+          "category": "sweater",
+          "color": "black",
+          "attributes": [],
+          "description": "This sweater is black.",
+          "reasons": [
+            "Pairs shorts with sweater.",
+            "Black works as a neutral in this pairing."
+          ]
+        },
+        {
+          "image": "clothing_catalog/images/blue-plaid-shirt.jpg",
+          "category": "shirt, blouse",
+          "color": "light blue",
+          "attributes": [
+            "set-in sleeve",
+            "single breasted",
+            "wrist-length"
+          ],
+          "description": "This shirt is light blue. Details: set-in sleeve, single breasted and wrist-length.",
+          "reasons": [
+            "Pairs shorts with shirt.",
+            "Light gray works as a neutral in this pairing."
+          ]
+        },
+        {
+          "image": "clothing_catalog/images/brown-plaid-shirt.jpg",
+          "category": "shirt, blouse",
+          "color": "brown",
+          "attributes": [],
+          "description": "This shirt is brown.",
+          "reasons": [
+            "Pairs shorts with shirt.",
+            "Brown works as a neutral in this pairing."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -111,6 +111,63 @@ def garment_regions(image, weights, device):
             yield bbox, YOLO_TO_GARMENT[label]
 
 
+class GarmentPredictor:
+    def __init__(self, checkpoint_path, *, cpu=False):
+        self.device = pick_device(cpu)
+        checkpoint = torch.load(checkpoint_path, map_location=self.device, weights_only=False)
+        self.category_names = checkpoint["category_names"]
+        self.attribute_names = checkpoint["attribute_names"]
+        self.model = VGGClassifier(
+            len(self.category_names), len(self.attribute_names), variant=checkpoint["variant"]
+        )
+        self.model.load_state_dict(checkpoint["model_state_dict"])
+        self.model.to(self.device)
+        self.model.eval()
+        self.transform = make_transforms(checkpoint["image_size"], training=False)
+
+    def predict(self, image_path, *, yolo_weights=None, threshold=0.5):
+        with Image.open(image_path) as source:
+            image = source.convert("RGB")
+        predictions = []
+        with redirect_stdout(sys.stderr):
+            regions = list(garment_regions(image, yolo_weights, self.device))
+        for bbox, allowed_categories in regions:
+            candidates = [
+                index for index, name in enumerate(self.category_names)
+                if allowed_categories is None or name in allowed_categories
+            ]
+            if not candidates:
+                continue
+
+            crop = image.crop(bbox)
+            batch = self.transform(crop).unsqueeze(0).to(self.device)
+            with torch.no_grad():
+                category_logits, attribute_logits = self.model(batch)
+
+            category_scores = category_logits.sigmoid()[0].tolist()
+            attribute_scores = attribute_logits.sigmoid()[0].tolist()
+            best_index = max(candidates, key=category_scores.__getitem__)
+            attributes = [
+                name for name, score in sorted(
+                    zip(self.attribute_names, attribute_scores), key=lambda pair: pair[1], reverse=True
+                )
+                if score >= threshold and name not in BORING_CLASSES
+            ]
+            predictions.append({
+                "bbox": list(bbox),
+                "category": self.category_names[best_index],
+                "category_score": category_scores[best_index],
+                "color": find_color_of_clothes(crop),
+                "attributes": attributes,
+            })
+
+        for prediction in predictions:
+            prediction["sentence"] = make_sentence(
+                short_name(prediction["category"]), prediction["color"], prediction["attributes"]
+            )
+        return predictions
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--checkpoint", required=True)
@@ -121,55 +178,10 @@ def main():
     parser.add_argument("--cpu", action="store_true")
     args = parser.parse_args()
 
-    device = pick_device(args.cpu)
-    checkpoint = torch.load(args.checkpoint, map_location=device, weights_only=False)
-    category_names = checkpoint["category_names"]
-    attribute_names = checkpoint["attribute_names"]
-    model = VGGClassifier(len(category_names), len(attribute_names), variant=checkpoint["variant"])
-    model.load_state_dict(checkpoint["model_state_dict"])
-    model.to(device)
-    model.eval()
-
-    with Image.open(args.image) as source:
-        image = source.convert("RGB")
-    transform = make_transforms(checkpoint["image_size"], training=False)
-    predictions = []
-    with redirect_stdout(sys.stderr):
-        regions = list(garment_regions(image, args.yolo_weights, device))
-    for bbox, allowed_categories in regions:
-        candidates = [
-            index for index, name in enumerate(category_names)
-            if allowed_categories is None or name in allowed_categories
-        ]
-        if not candidates:
-            continue
-
-        crop = image.crop(bbox)
-        batch = transform(crop).unsqueeze(0).to(device)
-        with torch.no_grad():
-            category_logits, attribute_logits = model(batch)
-
-        category_scores = category_logits.sigmoid()[0].tolist()
-        attribute_scores = attribute_logits.sigmoid()[0].tolist()
-        best_index = max(candidates, key=category_scores.__getitem__)
-        attributes = [
-            name for name, score in sorted(
-                zip(attribute_names, attribute_scores), key=lambda pair: pair[1], reverse=True
-            )
-            if score >= args.threshold and name not in BORING_CLASSES
-        ]
-        predictions.append({
-            "bbox": list(bbox),
-            "category": category_names[best_index],
-            "category_score": category_scores[best_index],
-            "color": find_color_of_clothes(crop),
-            "attributes": attributes,
-        })
-
-    for prediction in predictions:
-        prediction["sentence"] = make_sentence(
-            short_name(prediction["category"]), prediction["color"], prediction["attributes"]
-        )
+    predictor = GarmentPredictor(args.checkpoint, cpu=args.cpu)
+    predictions = predictor.predict(
+        args.image, yolo_weights=args.yolo_weights, threshold=args.threshold
+    )
 
     if args.json:
         print(json.dumps(predictions, indent=2))

@@ -1,0 +1,63 @@
+{
+  "input": "clothing_catalog/images/black-red-trim-coat.jpg",
+  "garment": {
+    "bbox": [
+      0,
+      0,
+      2313,
+      2598
+    ],
+    "category": "coat",
+    "category_score": 0.9401537179946899,
+    "color": "black",
+    "attributes": [
+      "wrist-length",
+      "set-in sleeve",
+      "plain (pattern)"
+    ],
+    "sentence": "This coat is black. Details: wrist-length, set-in sleeve and plain (pattern).",
+    "number": 1
+  },
+  "recommendations": [
+    {
+      "image": "clothing_catalog/images/black-knit-sweater.jpg",
+      "category": "sweater",
+      "color": "black",
+      "attributes": [],
+      "description": "This sweater is black.",
+      "reasons": [
+        "Pairs coat with sweater.",
+        "Both pieces use black for a tonal pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/black-long-dress.jpg",
+      "category": "dress",
+      "color": "black",
+      "attributes": [
+        "set-in sleeve",
+        "wrist-length"
+      ],
+      "description": "This dress is black. Details: set-in sleeve and wrist-length.",
+      "reasons": [
+        "Pairs coat with dress.",
+        "Both pieces use black for a tonal pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/blue-plaid-shirt.jpg",
+      "category": "shirt, blouse",
+      "color": "light blue",
+      "attributes": [
+        "set-in sleeve",
+        "single breasted",
+        "wrist-length"
+      ],
+      "description": "This shirt is light blue. Details: set-in sleeve, single breasted and wrist-length.",
+      "reasons": [
+        "Pairs coat with shirt.",
+        "Black works as a neutral in this pairing."
+      ]
+    }
+  ]
+}

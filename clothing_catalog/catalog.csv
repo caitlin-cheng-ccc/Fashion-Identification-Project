@@ -1,0 +1,37 @@
+image,category,color,attributes,description,predicted_category,category_score,predicted_color,predicted_attributes,review_flags
+images/black-knit-sweater.jpg,sweater,black,[],This sweater is black.,coat,0.863419234752655,dark green,"[""wrist-length"", ""set-in sleeve"", ""plain (pattern)"", ""lining"", ""normal waist""]","category, color"
+images/black-long-dress.jpg,dress,black,"[""set-in sleeve"", ""wrist-length""]",This dress is black. Details: set-in sleeve and wrist-length.,dress,0.9961062073707581,black,"[""set-in sleeve"", ""wrist-length""]",
+images/black-long-skirt.jpg,skirt,black,[],This skirt is black.,coat,0.4737711548805237,black,"[""plain (pattern)""]",category
+images/black-red-trim-coat.jpg,coat,black,"[""wrist-length"", ""set-in sleeve"", ""plain (pattern)""]","This coat is black. Details: wrist-length, set-in sleeve and plain (pattern).",coat,0.9401537179946899,black,"[""wrist-length"", ""set-in sleeve"", ""plain (pattern)""]",
+images/black-waistcoat.jpg,vest,black,"[""single breasted""]",This vest is black. Details: single breasted.,vest,0.7468643188476562,black,"[""single breasted""]",
+images/blue-floral-skirt.jpg,skirt,light blue,[],This skirt is light blue.,dress,0.47359177470207214,gray,"[""set-in sleeve""]","category, color"
+images/blue-plaid-shirt.jpg,"shirt, blouse",light blue,"[""set-in sleeve"", ""single breasted"", ""wrist-length""]","This shirt is light blue. Details: set-in sleeve, single breasted and wrist-length.","shirt, blouse",0.5502702593803406,beige,"[""set-in sleeve"", ""single breasted"", ""wrist-length""]",color
+images/brown-plaid-shirt.jpg,"shirt, blouse",brown,[],This shirt is brown.,dress,0.14952008426189423,gray,"[""wrist-length"", ""set-in sleeve""]","category, color"
+images/charcoal-overcoat.jpg,coat,dark gray,"[""plain (pattern)"", ""wrist-length"", ""set-in sleeve"", ""regular (fit)"", ""lining""]","This coat is dark gray. Details: plain (pattern), wrist-length, set-in sleeve, regular (fit) and lining.",coat,0.9014769196510315,black,"[""plain (pattern)"", ""wrist-length"", ""set-in sleeve"", ""regular (fit)"", ""lining""]",color
+images/charcoal-trousers.jpg,pants,dark gray,[],These pants are dark gray.,jumpsuit,0.39853140711784363,dark gray,"[""plain (pattern)""]",category
+images/cream-knit-sweater.jpg,sweater,white,[],This sweater is white.,"top, t-shirt, sweatshirt",0.13318398594856262,beige,"[""wrist-length"", ""plain (pattern)"", ""set-in sleeve""]","category, color"
+images/cream-ruched-blouse.jpg,"shirt, blouse",beige,[],This shirt is beige.,coat,0.16770416498184204,beige,"[""wrist-length"", ""set-in sleeve""]",category
+images/cream-striped-shirt.jpg,"shirt, blouse",beige,"[""set-in sleeve"", ""wrist-length"", ""single breasted""]","This shirt is beige. Details: set-in sleeve, wrist-length and single breasted.","shirt, blouse",0.4182129502296448,beige,"[""set-in sleeve"", ""wrist-length"", ""single breasted""]",
+images/cream-trousers.jpg,pants,beige,[],These pants are beige.,skirt,0.6144616007804871,light gray,[],"category, color"
+images/embroidered-pink-skirt.jpg,skirt,pink,[],This skirt is pink.,dress,0.2143620103597641,gray,[],"category, color"
+images/floral-skirt.jpg,skirt,beige,[],This skirt is beige.,coat,0.24954979121685028,gray,"[""wrist-length"", ""set-in sleeve""]","category, color"
+images/gray-collarless-shirt.jpg,"shirt, blouse",gray,"[""set-in sleeve"", ""wrist-length"", ""plain (pattern)"", ""single breasted""]","This shirt is gray. Details: set-in sleeve, wrist-length, plain (pattern) and single breasted.","shirt, blouse",0.21371491253376007,gray,"[""set-in sleeve"", ""wrist-length"", ""plain (pattern)"", ""single breasted""]",
+images/gray-trousers.jpg,pants,gray,"[""plain (pattern)""]",These pants are gray. Details: plain (pattern).,pants,0.6582285761833191,gray,"[""plain (pattern)""]",
+images/green-short-sleeve-sweater.jpg,sweater,green,[],This sweater is green.,"shirt, blouse",0.49598991870880127,olive,"[""set-in sleeve"", ""single breasted""]","category, color"
+images/ivory-short-coat.jpg,coat,white,[],This coat is white.,jacket,0.1999529004096985,gray,"[""wrist-length""]","category, color"
+images/navy-cropped-jacket.jpg,jacket,navy,[],This jacket is navy.,coat,0.5037845969200134,black,"[""plain (pattern)"", ""single breasted"", ""set-in sleeve"", ""wrist-length"", ""lining""]","category, color"
+images/navy-red-trim-jacket.jpg,jacket,navy,[],This jacket is navy.,coat,0.9016343951225281,navy,"[""plain (pattern)"", ""set-in sleeve"", ""wrist-length"", ""lining"", ""single breasted""]",category
+images/olive-tailored-jacket.jpg,jacket,olive,"[""wrist-length"", ""plain (pattern)"", ""set-in sleeve"", ""zip-up""]","This jacket is olive. Details: wrist-length, plain (pattern), set-in sleeve and zip-up.",jacket,0.6331987380981445,dark gray,"[""wrist-length"", ""plain (pattern)"", ""set-in sleeve"", ""zip-up""]",color
+images/orange-embroidered-dress.jpg,dress,orange,"[""set-in sleeve""]",This dress is orange. Details: set-in sleeve.,dress,0.9669344425201416,brown,"[""set-in sleeve""]",color
+images/pink-and-gold-dress.jpg,dress,pink,"[""short (length)"", ""set-in sleeve""]",This dress is pink. Details: short (length) and set-in sleeve.,dress,0.7153264880180359,pink,"[""short (length)"", ""set-in sleeve""]",
+images/pink-gown.jpg,dress,pink,"[""wrist-length"", ""set-in sleeve""]",This dress is pink. Details: wrist-length and set-in sleeve.,dress,0.8383394479751587,beige,"[""wrist-length"", ""set-in sleeve""]",color
+images/purple-floral-skirt.jpg,skirt,purple,[],This skirt is purple.,dress,0.16227896511554718,dark gray,[],"category, color"
+images/red-knit-sweater.jpg,sweater,dark red,[],This sweater is dark red.,dress,0.13924816250801086,dark red,"[""plain (pattern)""]",category
+images/red-tailored-jacket.jpg,jacket,dark red,[],This jacket is dark red.,"top, t-shirt, sweatshirt",0.23140554130077362,black,"[""wrist-length"", ""set-in sleeve""]","category, color"
+images/striped-jacket.jpg,jacket,brown,[],This jacket is brown.,"bag, wallet",0.10523967444896698,gray,[],"category, color"
+images/tan-breeches.jpg,shorts,beige,[],These shorts are beige.,pants,0.3937704563140869,gray,[],"category, color"
+images/tan-cape-coat.jpg,cape,brown,[],This cape is brown.,coat,0.8240457773208618,gray,"[""wrist-length"", ""plain (pattern)"", ""set-in sleeve""]","category, color"
+images/tan-trousers.jpg,pants,beige,[],These pants are beige.,jumpsuit,0.3998929262161255,beige,"[""plain (pattern)""]",category
+images/tan-waistcoat.jpg,vest,beige,"[""single breasted""]",This vest is beige. Details: single breasted.,vest,0.6070629954338074,gray,"[""single breasted""]",color
+images/white-bow-blouse.jpg,"shirt, blouse",white,[],This shirt is white.,dress,0.3172350227832794,white,"[""plain (pattern)"", ""wrist-length""]",category
+images/white-long-dress.jpg,dress,white,"[""set-in sleeve"", ""plain (pattern)"", ""wrist-length""]","This dress is white. Details: set-in sleeve, plain (pattern) and wrist-length.",dress,0.9787348508834839,light gray,"[""set-in sleeve"", ""plain (pattern)"", ""wrist-length""]",color

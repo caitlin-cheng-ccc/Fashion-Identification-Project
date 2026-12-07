@@ -1,0 +1,58 @@
+{
+  "input": "clothing_catalog/images/gray-trousers.jpg",
+  "garment": {
+    "bbox": [
+      0,
+      0,
+      1024,
+      2144
+    ],
+    "category": "pants",
+    "category_score": 0.6582285761833191,
+    "color": "gray",
+    "attributes": [
+      "plain (pattern)"
+    ],
+    "sentence": "These pants are gray. Details: plain (pattern).",
+    "number": 1
+  },
+  "recommendations": [
+    {
+      "image": "clothing_catalog/images/black-knit-sweater.jpg",
+      "category": "sweater",
+      "color": "black",
+      "attributes": [],
+      "description": "This sweater is black.",
+      "reasons": [
+        "Pairs pants with sweater.",
+        "Black works as a neutral in this pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/blue-plaid-shirt.jpg",
+      "category": "shirt, blouse",
+      "color": "light blue",
+      "attributes": [
+        "set-in sleeve",
+        "single breasted",
+        "wrist-length"
+      ],
+      "description": "This shirt is light blue. Details: set-in sleeve, single breasted and wrist-length.",
+      "reasons": [
+        "Pairs pants with shirt.",
+        "Gray works as a neutral in this pairing."
+      ]
+    },
+    {
+      "image": "clothing_catalog/images/brown-plaid-shirt.jpg",
+      "category": "shirt, blouse",
+      "color": "brown",
+      "attributes": [],
+      "description": "This shirt is brown.",
+      "reasons": [
+        "Pairs pants with shirt.",
+        "Brown works as a neutral in this pairing."
+      ]
+    }
+  ]
+}
