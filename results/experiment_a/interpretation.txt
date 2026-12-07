@@ -1,0 +1,28 @@
+Experiment A evaluated vgg_garments.pt on 4,516 labeled crops from 1,150
+Fashionpedia validation images. Eight previously inspected pilot images were
+excluded. The evaluation images had zero filename overlap with the official
+training annotations. The checkpoint does not record its full selection history.
+
+Top-1 category accuracy was 0.8530 and category macro-F1 was 0.6201.
+At the existing attribute threshold of 0.5, attribute macro-F1 was 0.0768 and
+attribute micro-F1 was 0.5663. The tables in summary.json rank categories and
+attributes by exact F1, breaking ties alphabetically. Sample count means the
+number of crops with a positive reference label.
+
+Of the 294 attribute labels, 226 scored zero. This includes 26 labels with no
+positive test crops and no predicted positives. Their F1 is undefined and the
+evaluator's zero_division=0 convention assigns zero to each. Averaging over the
+268 supported labels gives 0.0843. Of those labels, 199 were never predicted and
+one was predicted at least once but had no true positives.
+
+Among supported labels, positive test frequency and F1 had a Spearman rank
+correlation of 0.615. All 73 labels with 1–5 positives scored zero, while the
+38 labels with more than 100 positives averaged 0.3982. The three most frequently
+predicted attributes accounted for 55.2% of aggregate attribute true positives.
+These results explain why micro-F1, which pools decisions, is much higher.
+
+At the fixed threshold, pooled precision was 78.9% and pooled recall was 44.2%.
+The prevalence of labels with no positive predictions makes the threshold a
+plausible contributor. The confusion counts do not show whether rare positives
+rank above negatives below 0.5. Training label frequencies and raw score rankings
+would be needed to assess the roles of training imbalance and the threshold.

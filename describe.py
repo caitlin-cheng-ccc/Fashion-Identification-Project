@@ -1,5 +1,7 @@
 import argparse
 import json
+import sys
+from contextlib import redirect_stdout
 
 import torch
 from PIL import Image
@@ -132,7 +134,9 @@ def main():
         image = source.convert("RGB")
     transform = make_transforms(checkpoint["image_size"], training=False)
     predictions = []
-    for bbox, allowed_categories in garment_regions(image, args.yolo_weights, device):
+    with redirect_stdout(sys.stderr):
+        regions = list(garment_regions(image, args.yolo_weights, device))
+    for bbox, allowed_categories in regions:
         candidates = [
             index for index, name in enumerate(category_names)
             if allowed_categories is None or name in allowed_categories
