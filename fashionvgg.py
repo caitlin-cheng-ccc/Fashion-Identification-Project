@@ -79,6 +79,7 @@ def read_records(annotations):
                 attribute_ids.add(int(attribute_id))
                 
             garment_name = category_names[category_to_index[int(garment["category_id"])]]
+            # adds compatible part's attributes to a garmet when the center of the part's bounding box falls inside the garmet box
             for part in parts_per_image[image_id]:
                 part_name = part_names[int(part["category_id"])]
                 if GARMENT_PARTS[part_name] == "upper" and garment_name not in UPPER_BODY_GARMENTS:
@@ -221,6 +222,7 @@ def train(args):
     print(f"{len(category_names)} garment categories, {len(attribute_names)} attributes")
     print("Garment categories:", "; ".join(category_names))
     
+    # shuffles image filenames, selects first 10% for validation by default
     file_names = set()
     for record in records:
         file_names.add(record["file_name"])
@@ -315,7 +317,8 @@ def predict(args):
     print_top(category_probabilities, category_names, top_k=args.top_k, threshold=0.0)
     print("Attribute Predictions:")
     print_top(attribute_probabilities, attribute_names, top_k=args.top_k, threshold=args.threshold)
-            
+
+    # validation-fraction used to change proportion of valdiation split        
 def main():
     parser = argparse.ArgumentParser()
     commands = parser.add_subparsers(dest="command", required=True)

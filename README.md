@@ -19,6 +19,12 @@ Commit `455c8c8` removed the saved Fashionpedia experiment results and the
 runway pilot images, references, and download script. `eval.py` is still
 available for evaluating a trained model against Fashionpedia.
 
+## Future work
+
+Use the `segmentation` field in the existing Fashionpedia annotations to
+capture exact garment outlines and potentially improve the model. The current
+VGG training pipeline leaves this field unused.
+
 ## Clothing recommendations
 
 From the project root, use the same Python environment as `describe.py`:
