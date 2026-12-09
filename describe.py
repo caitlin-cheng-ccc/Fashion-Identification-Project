@@ -14,8 +14,8 @@ BORING_CLASSES = { "symmetrical", "no non-textile material", "no special manufac
     "no waistline", }
 
 YOLO_TO_GARMENT = {
-    "short_sleeved_shirt": ["top, t-shirt, sweatshirt", "shirt, blouse", "sweater"],
-    "long_sleeved_shirt": ["top, t-shirt, sweatshirt", "shirt, blouse", "cardigan"],
+    "short_sleeved_shirt": ["top, t-shirt, sweatshirt", "shirt, blouse", "sweater", "jacket"],
+    "long_sleeved_shirt": ["top, t-shirt, sweatshirt", "shirt, blouse", "cardigan", "jacket"],
     "short_sleeved_outwear": ["jacket", "coat", "cardigan", "vest"],
     "long_sleeved_outwear": ["jacket", "coat", "cardigan", "cape"],
     "vest": ["top, t-shirt, sweatshirt", "shirt, blouse", "vest"],
@@ -35,7 +35,7 @@ DRESS_LABELS = {"short_sleeved_dress", "long_sleeved_dress", "vest_dress", "slin
 
 MIN_CONFIDENCE = 0.5
 INNER_TOP_CONFIDENCE = 0.2
-ZOOM_CONFIDENCE = 0.25
+ZOOM_CONFIDENCE = 0.1
 
 # Now stopped being lazy
 COLORS = {
@@ -131,9 +131,9 @@ def rgb_to_lab(rgb):
     
     r, g, b = rgb
     r, g, b = linear(r), linear(g), linear(b)
-    x = 0.4124564 * r + 0.3575761 * g + 0.1804375 * b
-    y = 0.2126729 * r + 0.7151522 * g + 0.0721750 * b
-    z = 0.0193339 * r + 0.1191920 * g + 0.9503041 * b
+    x = (0.4124564 * r + 0.3575761 * g + 0.1804375 * b) / 0.95047
+    y = (0.2126729 * r + 0.7151522 * g + 0.0721750 * b) / 1.00000
+    z = (0.0193339 * r + 0.1191920 * g + 0.9503041 * b) / 1.08883
     l = 116 * f(y) - 16
     a = 500 * (f(x) - f(y))
     b = 200 * (f(y) - f(z))
@@ -197,7 +197,7 @@ def find_color_of_clothes(crop, mask_crop):
         pixels_per_name[name] = pixels_per_name.get(name, 0) + count
 
     names = sorted(pixels_per_name, key=pixels_per_name.get, reverse=True)
-    for name in names:
+    for name in names[1:]:
         if pixels_per_name[name] >= 0.3*len(garment_pixels) and different_colors(names[0], name):
             return names[0] + " and " + name
     return names[0]
@@ -276,7 +276,7 @@ def garment_regions(image, weights, device, *, detector=None):
         from ultralytics import YOLO
 
         detector = YOLO(weights)
-    result = detector.predict(image, device=str(device), verbose=False)[0]
+    result = detector.predict(image, device=str(device), conf=INNER_TOP_CONFIDENCE, verbose=False)[0]
     if not YOLO_TO_GARMENT.keys() & set(result.names.values()):
         raise ValueError("YOLO weights do not use any of the expected clothing labels.")
 
