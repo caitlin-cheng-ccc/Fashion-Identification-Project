@@ -15,9 +15,43 @@ This will create a `data/` directory containing two subdirectories:
 - `data/train/` — Contains the training images.
 - `data/validate/` — Contains the validation and test images.
 
-Commit `455c8c8` removed the saved Fashionpedia experiment results and the
-runway pilot images, references, and download script. `eval.py` is still
-available for evaluating a trained model against Fashionpedia.
+## Train model
+
+To train the model, run:
+
+```bash
+python fashionvgg.py train \
+    --images path/to/train/images \
+    --annotations path/to/instances_attributes_train2020.json \
+    --output path/to/model.pt
+```
+
+These are other Optional settings, with their defaults shown, that you can change for training:
+
+
+| Option | Default | What it does |
+|---|---|---|
+| `--variant` | `vgg11` | `vgg11` or `vgg16` |
+| `--image-size` | `224` | size each garment crop is resized to |
+| `--batch-size` | `16` | garments per training step |
+| `--epochs` | `20` | passes over the training data |
+| `--learning-rate` | `0.0001` | Adam learning rate |
+| `--validation-fraction` | `0.1` | share of training photos held out for validation |
+| `--workers` | `0` | data-loading processes |
+| `--seed` | `42` | random seed for the train/validation split |
+| `--cpu` | off | train on the CPU even if a GPU is available |
+
+## Evaluate model
+
+To see the model's MacroF1 and generate a confusion matrix for each prediction, run:
+
+```bash
+python eval.py
+```
+The command will also generate other comparable model performance scores, and worst 3 performed categories.
+
+## Describe predictions
+
 
 ## Future work
 
