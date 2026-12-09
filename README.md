@@ -59,6 +59,61 @@ Use the `segmentation` field in the existing Fashionpedia annotations to
 capture exact garment outlines and potentially improve the model. The current
 VGG training pipeline leaves this field unused.
 
+Collect per-garment color labels from Nowfashion and decide whether to add a
+color metric to the evaluation. Check how consistently the site labels colors
+and how well those labels map to the pipeline's color vocabulary.
+
+## Nowfashion evaluation references
+
+[Wardrobe references](clothing_catalog/nowfashion_wardrobe.jsonl) contains one
+JSON record per runway photo. Predictions map to `image_path`. The candidate `source_url` comes from
+the photo filename, and available rows were checked against the look number
+in the page caption.
+Skip rows with `status: unverified` when scoring. I marked outfit photos with unverified that I couldn't easily get the information from in the Web Preview. I did not scrape the actual page becuase I didn't have enough time to set up the architecture, and this way worked just as well for most of the clothing on NowFashion.
+
+Each wardrobe or accessory item stores the site's name, color, tags, and any
+material terms found on the item. `look_material_terms` comes from the page's
+Materials section and can describe multiple items. The Fashionpedia category
+and attribute candidates are automatic mappings.
+
+For outfit-level Key Piece recall, use looks with exactly one mapped Key
+Piece. Count a category hit when any predicted crop has the mapped category.
+Check each reference attribute on predictions with that category. This
+comparison can also count a matching garment elsewhere in the photo. The Key
+Piece score includes mapped categories even when the detector cannot find them.
+
+All-garment category recall counts every described item whose mapped category
+can be predicted by both the detector and classifier pipeline. It uses each
+prediction at most once per photo and scores `jacket` and `coat` separately.
+The per-photo results record hits, misses, and unmapped or unsupported items.
+The references include shoes and bags, which the full-photo detector does not
+propose to the classifier. Extra predictions do not affect recall.
+
+Run the evaluation from the project root:
+
+```bash
+python eval_nowfashion.py --cpu --update-readme
+```
+
+Per-photo results go to `clothing_catalog/nowfashion_eval_results.jsonl`.
+If multiple crops match the Key Piece category, attribute scoring uses the
+crop with the highest category score.
+
+### Now Fashion evaluation results
+
+<!-- nowfashion-results:start -->
+Checkpoint `vgg_garments.pt`, detector `deepfashion2_yolov8s-seg.pt`, attribute threshold `0.5`.
+
+| Metric | Result |
+| --- | --- |
+| Described looks | 464 |
+| Looks with one mapped Key Piece | 420 |
+| Key Piece category recall | 60.2% (253/420) |
+| All described garments category recall (supported categories) | 59.3% (535/902) |
+| Reference items excluded from all-garment recall | 726 unsupported, 754 unmapped |
+| Mapped attribute recall given a category hit | 16.1% (9/56) |
+<!-- nowfashion-results:end -->
+
 ## Clothing recommendations
 
 From the project root, use the same Python environment as `describe.py`:

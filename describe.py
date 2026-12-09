@@ -89,14 +89,15 @@ def make_sentence(garment, color, details):
         sentence += f" Details: {join_words(details)}."
     return sentence
 
-def garment_regions(image, weights, device):
+def garment_regions(image, weights, device, *, detector=None):
     if weights is None:
         yield (0, 0, image.width, image.height), None
         return
 
-    from ultralytics import YOLO
+    if detector is None:
+        from ultralytics import YOLO
 
-    detector = YOLO(weights)
+        detector = YOLO(weights)
     result = detector.predict(image, device=str(device), verbose=False)[0]
     if not YOLO_TO_GARMENT.keys() & set(result.names.values()):
         raise ValueError("YOLO weights do not use any of the expected clothing labels.")
@@ -124,13 +125,20 @@ class GarmentPredictor:
         self.model.to(self.device)
         self.model.eval()
         self.transform = make_transforms(checkpoint["image_size"], training=False)
+        self.detector = None
+        self.detector_weights = None
 
     def predict(self, image_path, *, yolo_weights=None, threshold=0.5):
         with Image.open(image_path) as source:
             image = source.convert("RGB")
         predictions = []
         with redirect_stdout(sys.stderr):
-            regions = list(garment_regions(image, yolo_weights, self.device))
+            if yolo_weights is not None and yolo_weights != self.detector_weights:
+                from ultralytics import YOLO
+
+                self.detector = YOLO(yolo_weights)
+                self.detector_weights = yolo_weights
+            regions = list(garment_regions(image, yolo_weights, self.device, detector=self.detector))
         for bbox, allowed_categories in regions:
             candidates = [
                 index for index, name in enumerate(self.category_names)
