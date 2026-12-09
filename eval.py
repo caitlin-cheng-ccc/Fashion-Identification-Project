@@ -83,20 +83,23 @@ def evaluate():
     
     # 2. updated scoring: one category per garment, attribute cutoff from validation, only labels in the test set
     cat_pred, att_pred = top_choice(cat_probs), att_probs >= cutoff
-    print(f"Top category, attribute cutoff {cutoff:.2f} from validation):")
+    print(f"Evaluated {len(records)} garment crops from {len({r['file_name'] for r in records})} images")
+    print(f"Top category (attribute cutoff {cutoff:.2f} from validation):")
     print(f"  Categories: VGG macro-F1 {macro(cat_true, cat_pred):.4f}, baseline {macro(cat_true, base_cat):.4f} | "
           f"{MIN_EXAMPLES}+ test examples {macro(cat_true, cat_pred, MIN_EXAMPLES):.4f} | accuracy {micro(cat_true, cat_pred):.4f}")
     print(f"  Attributes: VGG macro-F1 {macro(att_true, att_pred):.4f}, baseline {macro(att_true, base_att):.4f} | "
           f"{MIN_EXAMPLES}+ test examples {macro(att_true, att_pred, MIN_EXAMPLES):.4f} | micro-F1 {micro(att_true, att_pred):.4f}")
 
-    for file_name, cat_p, att_p in (("per_label_f1.csv", cat_pred, att_pred)):
-        with open(file_name, "w", newline="") as f:
-            writer = csv.writer(f)
-            writer.writerow(["label", "type", "f1", "TN", "FP", "FN", "TP"])
-            for kind, names, true, pred in (("category", cat_names, cat_true, cat_p), ("attribute", att_names, att_true, att_p)):
-                f1s = f1_score(true, pred, average=None, zero_division=0)
-                for name, f1, m in zip(names, f1s, multilabel_confusion_matrix(true, pred)):
-                    writer.writerow([name, kind, round(f1, 4), *m.ravel()])
+    with open("per_label_f1.csv", "w", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["label", "type", "f1", "TN", "FP", "FN", "TP"])
+        for kind, names, true, pred in (
+            ("category", cat_names, cat_true, cat_pred),
+            ("attribute", att_names, att_true, att_pred),
+        ):
+            f1s = f1_score(true, pred, average=None, zero_division=0)
+            for name, f1, matrix in zip(names, f1s, multilabel_confusion_matrix(true, pred)):
+                writer.writerow([name, kind, round(f1, 4), *matrix.ravel()])
 
     # 3 test garments with the most mistakes
     worst = np.lexsort(((att_true != att_pred).sum(axis=1), (cat_true != cat_pred).sum(axis=1)))[::-1][:3]
