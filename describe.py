@@ -242,7 +242,7 @@ def read_detections(result, image, shift_x=0, shift_y=0):
         if bbox[2] - bbox[0] < 2 or bbox[3] - bbox[1] < 2:
             continue
         if result.masks is not None:
-            outline = [(x + shift_x, y + shift_y) for x, y in result.masks.xy[i]]  # FIX 3: the garment's outline
+            outline = [(x + shift_x, y + shift_y) for x, y in result.masks.xy[i]] 
         else:
             outline = []
         detections.append({"bbox": bbox, "label": label, "confidence": float(box.conf.item()), "outline": outline})
@@ -256,8 +256,6 @@ def find_inner_top(garments, image, detector, device):
         left, top, right, bottom = outer["bbox"]
         zoomed = detector.predict(image.crop(outer["bbox"]), device=str(device), conf=ZOOM_CONFIDENCE, verbose=False)[0]
         for d in read_detections(zoomed, image, left, top):
-            # An inner top shows in the MIDDLE of an open jacket, and must not be the jacket itself
-            # or a garment we already have.
             middle = (d["bbox"][0] + d["bbox"][2]) / 2
             in_the_middle = abs(middle - (left + right) / 2) < 0.15 * (right - left)
             already_found = any(same_garment(d["bbox"], g["bbox"]) for g in garments + found)
@@ -265,10 +263,15 @@ def find_inner_top(garments, image, detector, device):
                 found.append(d)
     return found
 
+def main_person_box(image, device):
+    from ultralytics import YOLO
+    people = YOLO("yolov8n.pt").predict(image, classes=[0], device=str(device), verbose=False)[0]
+    if len(people.boxes) == 0:
+        return None
+    return max(people.boxes, key=lambda box: (box.xyxy[0][2] - box.xyxy[0][0]) * (box.xyxy[0][3] - box.xyxy[0][1]))
+
 def garment_regions(image, weights, device, *, detector=None):
     if weights is None:
-        # Whole image as one region. Must `return`, not `yield`: a yield anywhere
-        # turns this into a generator and the `return garments` below is lost.
         return [{"bbox": (0, 0, image.width, image.height), "label": None,
                  "confidence": 1.0, "outline": []}]
 
@@ -291,6 +294,13 @@ def garment_regions(image, weights, device, *, detector=None):
             yield bbox, YOLO_TO_GARMENT[label]
     """
     detections = read_detections(result, image)
+    for d in detections:
+        print(d["label"], round(d["confidence"], 2), d["bbox"], file=sys.stderr)
+        
+    person = main_person_box(image, device)
+    if person is not None:
+        person_bbox = person.xyxy[0].tolist()
+        detections = [d for d in detections if overlap(d["bbox"], person_bbox) >= 0.5]
     kept = [d for d in detections if d["confidence"] >= MIN_CONFIDENCE]
     for d in detections:
         if d["label"] in UPPER_LABELS and d["confidence"] < MIN_CONFIDENCE:
@@ -299,6 +309,10 @@ def garment_regions(image, weights, device, *, detector=None):
                         and not same_garment(d["bbox"], outer["bbox"])):
                     kept.append(d)
                     break
+    if not any(d["label"] in BOTTOM_LABELS or d["label"] in DRESS_LABELS for d in kept):
+        bottoms = [d for d in detections if d["label"] in BOTTOM_LABELS]
+        if bottoms:
+            kept.append(max(bottoms, key=lambda d: d["confidence"]))
     garments = []
     for d in kept:
         if d["label"] in DRESS_LABELS:
@@ -308,8 +322,9 @@ def garment_regions(image, weights, device, *, detector=None):
                 continue
         garments.append(d)
 
-    garments += find_inner_top(garments, image, detector, device)  # NEW
-    garments.sort(key=lambda d: d["bbox"][1])  # top of the photo first
+    
+    garments += find_inner_top(garments, image, detector, device) 
+    garments.sort(key=lambda d: d["bbox"][1])  
     return garments
 
 class GarmentPredictor:
@@ -366,6 +381,7 @@ class GarmentPredictor:
             ]
             predictions.append({
                 "bbox": list(bbox),
+                "outline": [[round(float(x)), round(float(y))] for x, y in region["outline"]],
                 "category": self.category_names[best_index],
                 "category_score": category_scores[best_index],
                 "yolo_label": region["label"],
@@ -380,6 +396,24 @@ class GarmentPredictor:
             )
         return predictions
 
+DRAW_MASK = [(230,25,75), (60,180,75), (255,225,25), (0,130,200), (245,130,48), (145,30,180), (70,240,240), (240,50,230), (210,245,60), (250,190,190), (0,128,128), (230,190,255), (170,110,40), (255,250,200), (128,0,0), (170,255,195), (128,128,0), (255,215,180), (0,0,128), (128,128,128)]
+
+def draw_prediction(image_path, predictions, output_path):
+    with Image.open(image_path) as image:
+        image = image.convert("RGBA")
+    overlay = Image.new("RGBA", image.size, (255, 255, 255, 0))
+    draw = ImageDraw.Draw(overlay)
+    for i, prediction in enumerate(predictions):
+        color = DRAW_MASK[i % len(DRAW_MASK)]
+        points = [tuple(point) for point in prediction["outline"]]
+        if len(points) >= 3:
+            draw.polygon(points, outline=color, width=3)
+        else:
+            draw.rectangle(prediction["bbox"], outline=color, width=3)
+        left, top = prediction["bbox"][:2]
+        draw.text((left, top), prediction["sentence"], fill=color)
+    combined = Image.alpha_composite(image, overlay).convert("RGB")
+    combined.save(output_path)
 
 def main():
     parser = argparse.ArgumentParser()
@@ -389,6 +423,7 @@ def main():
     parser.add_argument("--threshold", type=float, default=0.5, help="Minimum attribute score")
     parser.add_argument("--json", action="store_true", help="Output garment predictions as JSON")
     parser.add_argument("--cpu", action="store_true")
+    parser.add_argument("--draw", help="Output path for drawing predictions")
     args = parser.parse_args()
 
     predictor = GarmentPredictor(args.checkpoint, cpu=args.cpu)
@@ -401,6 +436,8 @@ def main():
     elif predictions:
         for prediction in predictions:
             print(prediction["sentence"])
+        if args.draw:
+            draw_prediction(args.image, predictions, args.draw)
     else:
         print("No supported garments detected.")
 

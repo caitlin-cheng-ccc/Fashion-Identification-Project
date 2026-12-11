@@ -52,16 +52,48 @@ The command will also generate other comparable model performance scores, and wo
 
 ## Describe predictions
 
+To describe the clothes in a photo, run:
+
+```bash
+python describe.py \
+  --checkpoint path/to/model/vgg_garments.pt \
+  --image path/to/photo.jpg \
+  --yolo-weights path/to/deepfashion2_yolov8s-seg.pt
+```
+
+The script finds each garment the main person in the photo is wearing, then
+prints one sentence per garment found with its category, color, and details.
+For example:
+
+```
+This jacket is pewter. Details: set-in sleeve, single breasted, shirt (collar) and wrist-length.
+```
+
+Garments are found with a YOLOv8 segmentation model trained on DeepFashion2
+(deepfashion2_yolov8s-seg.pt from https://huggingface.co/Bingsu/adetailer/tree/main).
+This model outlines each garment instead of only boxing it. The outline is used to
+pick the garment's color from its own pixel, without broadly defining all the outfit as
+one color and without the colors in the background. Garments worn by other people like audience or other models are ignored. The only one described is the model with the largest
+area in the photo described. The person detector is from yolov8n.pt which will download automatically when the script is first ran.
+
+Other optional settings include:
+
+| Option | Default | What it does |
+|---|---|---|
+| `--yolo-weights` | none | garment detector weights; without them the whole photo is treated as one garment |
+| `--threshold` | `0.5` | minimum score for a detail (attribute) to be included |
+| `--draw` | off | save a copy of the photo with each garment's outline and sentence draw on it, e.g. `--draw result.png` |
+| `--json` | off | print the predictions as JSON, including each garment's box and outline |
+| `--cpu` | off | run on the CPU even if a GPU is available |
 
 ## Future work
 
-Use the `segmentation` field in the existing Fashionpedia annotations to
-capture exact garment outlines and potentially improve the model. The current
-VGG training pipeline leaves this field unused.
+Train the VGG classifier on garment shapes instead of boxes. The garment detector outlines
+each garments but the classifier is still trained on rectangular crop of the image. `segmentation` field in the Fashionpedia annotations could be used to train on masked crops so the classifier only sees the garment itself.
 
-Collect per-garment color labels from Nowfashion and decide whether to add a
-color metric to the evaluation. Check how consistently the site labels colors
-and how well those labels map to the pipeline's color vocabulary.
+Improve the detection of layering and unsual styling of garments (like holding up the skirt so it confuses between skirt or shorts). The current detector sometimes misses a top inside of the jacket. It treats both items as one item. Fine-tuning the model on runway images where people not just wear a shirt normally but also for example with the sleeves rolled up will hopefully solve this problem.
+
+Make the main person check better. The current implementation is the biggest person that covers the area of the photo will be the one describe but it might cause some problems when the camera is positioned behind an audience member.
 
 ## Nowfashion evaluation references
 
