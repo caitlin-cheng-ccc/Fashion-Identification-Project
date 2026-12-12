@@ -1,8 +1,0 @@
-Annotations: data/validate/instances_attributes_val2020.json
-Checkpoint: vgg_garments.pt; detector: deepfashion2_yolov8s-seg.pt; attribute cutoff: 0.5
-Evaluated 1158 images
-Test garments the pipeline can detect: 2035; garments it predicted: 2372
-Category recall by photo: 0.7174 (1460/2035; exact labels, one use per prediction)
-Detection: recall 0.8256, precision 0.7083 (IoU >= 0.5)
-Categories: macro-F1 on found garments 0.4938, end to end 0.4438, accuracy on found garments 0.8077
-Attributes: macro-F1 on found garments 0.0607, end to end 0.0545

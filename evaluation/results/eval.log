@@ -1,0 +1,7 @@
+Evaluated 4547 garment crops from 1158 images
+Top category (attribute cutoff 0.10 from validation):
+  Categories: VGG macro-F1 0.6179, baseline 0.0184
+  Attributes: VGG macro-F1 0.1817, baseline 0.0085
+eda89dd86ee5917472dca45f33a70d08.jpg box [335.0, 337.0, 124.0, 330.0]: true ['scarf'], predicted ['dress']
+8fd977cccd42dde5ebe8785b3929f801.jpg box [255.0, 423.0, 132.0, 300.0]: true ['bag, wallet'], predicted ['coat']
+3fe7ee5e245a4e4eaf88181e5186333a.jpg box [220.0, 342.0, 261.0, 437.0]: true ['scarf'], predicted ['coat']

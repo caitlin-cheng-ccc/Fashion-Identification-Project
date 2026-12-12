@@ -1,0 +1,120 @@
+nohup: ignoring input
+[I 2026-12-07 20:50:09,163] A new study created in RDB with name: vgg_garments
+trial 0 epoch 1: validation score 0.1440
+trial 0 epoch 2: validation score 0.1752
+trial 0 epoch 3: validation score 0.1723
+trial 0 epoch 4: validation score 0.1784
+[I 2026-12-07 20:53:22,812] Trial 0 finished with value: 0.1784204662599388 and parameters: {'learning_rate': 0.000244708612483426, 'batch_size': 32, 'dropout': 0.3480643010185123, 'weight_decay': 0.0003121399948006894, 'pos_weight_cap': 1, 'color_jitter': 0.2}. Best is trial 0 with value: 0.1784204662599388.
+trial 1 epoch 1: validation score 0.0701
+trial 1 epoch 2: validation score 0.0802
+trial 1 epoch 3: validation score 0.1128
+trial 1 epoch 4: validation score 0.1259
+[I 2026-12-07 20:56:33,662] Trial 1 finished with value: 0.12592831607260033 and parameters: {'learning_rate': 0.0006710058888621372, 'batch_size': 16, 'dropout': 0.3983245244160546, 'weight_decay': 9.579100632915059e-06, 'pos_weight_cap': 20, 'color_jitter': 0.2}. Best is trial 0 with value: 0.1784204662599388.
+trial 2 epoch 1: validation score 0.0470
+trial 2 epoch 2: validation score 0.0538
+trial 2 epoch 3: validation score 0.0608
+trial 2 epoch 4: validation score 0.0639
+[I 2026-12-07 20:59:45,010] Trial 2 finished with value: 0.06387968183118377 and parameters: {'learning_rate': 0.0006722462762942421, 'batch_size': 16, 'dropout': 0.5483126527814116, 'weight_decay': 4.087494945296421e-06, 'pos_weight_cap': 50, 'color_jitter': 0.4}. Best is trial 0 with value: 0.1784204662599388.
+trial 3 epoch 1: validation score 0.1027
+trial 3 epoch 2: validation score 0.1714
+trial 3 epoch 3: validation score 0.1930
+trial 3 epoch 4: validation score 0.2080
+[I 2026-12-07 21:03:01,435] Trial 3 finished with value: 0.20796162072614216 and parameters: {'learning_rate': 6.281183886242004e-05, 'batch_size': 32, 'dropout': 0.4501159958053465, 'weight_decay': 1.1896208064125373e-05, 'pos_weight_cap': 50, 'color_jitter': 0.2}. Best is trial 3 with value: 0.20796162072614216.
+trial 4 epoch 1: validation score 0.1654
+trial 4 epoch 2: validation score 0.2028
+trial 4 epoch 3: validation score 0.2222
+trial 4 epoch 4: validation score 0.2342
+[I 2026-12-07 21:06:13,564] Trial 4 finished with value: 0.23421973444938884 and parameters: {'learning_rate': 7.613807667209777e-05, 'batch_size': 16, 'dropout': 0.5134999048142146, 'weight_decay': 0.0004174342101169613, 'pos_weight_cap': 5, 'color_jitter': 0.0}. Best is trial 4 with value: 0.23421973444938884.
+trial 5 epoch 1: validation score 0.1423
+trial 5 epoch 2: validation score 0.2030
+trial 5 epoch 3: validation score 0.2377
+trial 5 epoch 4: validation score 0.2449
+[I 2026-12-07 21:09:32,574] Trial 5 finished with value: 0.24493216987123856 and parameters: {'learning_rate': 7.075703547885792e-05, 'batch_size': 64, 'dropout': 0.27797670903857263, 'weight_decay': 8.253003054771358e-05, 'pos_weight_cap': 5, 'color_jitter': 0.0}. Best is trial 5 with value: 0.24493216987123856.
+trial 6 epoch 1: validation score 0.1858
+trial 6 epoch 2: validation score 0.2243
+trial 6 epoch 3: validation score 0.2534
+trial 6 epoch 4: validation score 0.2632
+[I 2026-12-07 21:12:43,505] Trial 6 finished with value: 0.26318462639688006 and parameters: {'learning_rate': 6.200385586134792e-05, 'batch_size': 16, 'dropout': 0.3643384382074512, 'weight_decay': 1.118386630551167e-06, 'pos_weight_cap': 1, 'color_jitter': 0.2}. Best is trial 6 with value: 0.26318462639688006.
+trial 7 epoch 1: validation score 0.0626
+trial 7 epoch 2: validation score 0.0786
+[I 2026-12-07 21:14:19,548] Trial 7 pruned. 
+trial 8 epoch 1: validation score 0.1006
+trial 8 epoch 2: validation score 0.1637
+[I 2026-12-07 21:16:00,092] Trial 8 pruned. 
+trial 9 epoch 1: validation score 0.1030
+trial 9 epoch 2: validation score 0.1686
+[I 2026-12-07 21:17:35,743] Trial 9 pruned. 
+trial 10 epoch 1: validation score 0.1862
+trial 10 epoch 2: validation score 0.2250
+trial 10 epoch 3: validation score 0.2557
+trial 10 epoch 4: validation score 0.2645
+[I 2026-12-07 21:20:46,632] Trial 10 finished with value: 0.26447101577163595 and parameters: {'learning_rate': 0.00024210930826599642, 'batch_size': 16, 'dropout': 0.24783545708473204, 'weight_decay': 1.0247634388393729e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 10 with value: 0.26447101577163595.
+trial 11 epoch 1: validation score 0.1803
+trial 11 epoch 2: validation score 0.2241
+trial 11 epoch 3: validation score 0.2514
+trial 11 epoch 4: validation score 0.2621
+[I 2026-12-07 21:23:58,126] Trial 11 finished with value: 0.2620743664864186 and parameters: {'learning_rate': 4.8586866832528464e-05, 'batch_size': 16, 'dropout': 0.30780704367051454, 'weight_decay': 2.0485441305154697e-06, 'pos_weight_cap': 1, 'color_jitter': 0.2}. Best is trial 10 with value: 0.26447101577163595.
+trial 12 epoch 1: validation score 0.1462
+trial 12 epoch 2: validation score 0.2113
+trial 12 epoch 3: validation score 0.2412
+trial 12 epoch 4: validation score 0.2502
+[I 2026-12-07 21:27:17,440] Trial 12 finished with value: 0.25018205701602675 and parameters: {'learning_rate': 0.0002679984991100982, 'batch_size': 64, 'dropout': 0.3085455949298332, 'weight_decay': 1.610608463339546e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 10 with value: 0.26447101577163595.
+trial 13 epoch 1: validation score 0.1905
+trial 13 epoch 2: validation score 0.2058
+trial 13 epoch 3: validation score 0.2484
+trial 13 epoch 4: validation score 0.2547
+[I 2026-12-07 21:30:28,256] Trial 13 finished with value: 0.254699465191813 and parameters: {'learning_rate': 0.00019663865750965437, 'batch_size': 16, 'dropout': 0.40349883875463677, 'weight_decay': 1.429222644473364e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 10 with value: 0.26447101577163595.
+trial 14 epoch 1: validation score 0.1125
+trial 14 epoch 2: validation score 0.1856
+[I 2026-12-07 21:32:03,349] Trial 14 pruned. 
+trial 15 epoch 1: validation score 0.1567
+trial 15 epoch 2: validation score 0.2014
+[I 2026-12-07 21:33:39,058] Trial 15 pruned. 
+trial 16 epoch 1: validation score 0.1803
+trial 16 epoch 2: validation score 0.2177
+trial 16 epoch 3: validation score 0.2478
+trial 16 epoch 4: validation score 0.2483
+[I 2026-12-07 21:36:51,409] Trial 16 finished with value: 0.2482638382935918 and parameters: {'learning_rate': 0.00024540049444655667, 'batch_size': 16, 'dropout': 0.3383311528834029, 'weight_decay': 8.534552296039397e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 10 with value: 0.26447101577163595.
+trial 17 epoch 1: validation score 0.1968
+trial 17 epoch 2: validation score 0.2290
+trial 17 epoch 3: validation score 0.2605
+trial 17 epoch 4: validation score 0.2702
+[I 2026-12-07 21:40:02,965] Trial 17 finished with value: 0.27015658620090743 and parameters: {'learning_rate': 0.00019129900917181118, 'batch_size': 16, 'dropout': 0.21318446246867467, 'weight_decay': 2.9012920819922466e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 17 with value: 0.27015658620090743.
+trial 18 epoch 1: validation score 0.2070
+trial 18 epoch 2: validation score 0.2362
+trial 18 epoch 3: validation score 0.2624
+trial 18 epoch 4: validation score 0.2736
+[I 2026-12-07 21:43:13,413] Trial 18 finished with value: 0.27357739870819087 and parameters: {'learning_rate': 0.00011488803541266671, 'batch_size': 16, 'dropout': 0.2383690828789378, 'weight_decay': 5.280614097908704e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 18 with value: 0.27357739870819087.
+trial 19 epoch 1: validation score 0.1882
+trial 19 epoch 2: validation score 0.2249
+trial 19 epoch 3: validation score 0.2535
+trial 19 epoch 4: validation score 0.2636
+[I 2026-12-07 21:46:24,440] Trial 19 finished with value: 0.26361669789047976 and parameters: {'learning_rate': 5.7780761401195266e-05, 'batch_size': 16, 'dropout': 0.2703878763172325, 'weight_decay': 1.1045545929234812e-05, 'pos_weight_cap': 1, 'color_jitter': 0.4}. Best is trial 18 with value: 0.27357739870819087.
+trial 20 epoch 1: validation score 0.1812
+trial 20 epoch 2: validation score 0.2176
+trial 20 epoch 3: validation score 0.2314
+[I 2026-12-07 21:48:47,606] Trial 20 pruned. 
+trial 21 epoch 1: validation score 0.2012
+trial 21 epoch 2: validation score 0.2333
+trial 21 epoch 3: validation score 0.2652
+trial 21 epoch 4: validation score 0.2735
+[I 2026-12-07 21:51:58,396] Trial 21 finished with value: 0.2735334958876914 and parameters: {'learning_rate': 6.987445417760628e-05, 'batch_size': 16, 'dropout': 0.20696260094369784, 'weight_decay': 3.881749703931819e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 18 with value: 0.27357739870819087.
+trial 22 epoch 1: validation score 0.2052
+trial 22 epoch 2: validation score 0.2267
+trial 22 epoch 3: validation score 0.2566
+trial 22 epoch 4: validation score 0.2693
+[I 2026-12-07 21:55:08,992] Trial 22 finished with value: 0.2692847452616087 and parameters: {'learning_rate': 0.00013581190112180644, 'batch_size': 16, 'dropout': 0.2775076446996321, 'weight_decay': 3.791447819242265e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 18 with value: 0.27357739870819087.
+trial 23 epoch 1: validation score 0.2011
+trial 23 epoch 2: validation score 0.2406
+trial 23 epoch 3: validation score 0.2652
+trial 23 epoch 4: validation score 0.2684
+[I 2026-12-07 21:58:19,992] Trial 23 finished with value: 0.2683595976105735 and parameters: {'learning_rate': 0.00015014960931010427, 'batch_size': 16, 'dropout': 0.2162047639498252, 'weight_decay': 6.968582179886257e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 18 with value: 0.27357739870819087.
+trial 24 epoch 1: validation score 0.2025
+trial 24 epoch 2: validation score 0.2277
+trial 24 epoch 3: validation score 0.2663
+trial 24 epoch 4: validation score 0.2673
+[I 2026-12-07 22:01:30,854] Trial 24 finished with value: 0.2673198857910738 and parameters: {'learning_rate': 0.00010324012755582176, 'batch_size': 16, 'dropout': 0.30803422798040436, 'weight_decay': 1.12823354274626e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}. Best is trial 18 with value: 0.27357739870819087.
+
+Best validation score 0.2736 with {'learning_rate': 0.00011488803541266671, 'batch_size': 16, 'dropout': 0.2383690828789378, 'weight_decay': 5.280614097908704e-06, 'pos_weight_cap': 1, 'color_jitter': 0.0}
+Train the final model with:
+python fashionvgg.py train --images data/train/images/train --annotations data/train/instances_attributes_train2020.json --output vgg_garments_tuned.pt --workers 8 --learning-rate 0.000115 --batch-size 16 --dropout 0.238 --weight-decay 0.000005 --pos-weight-cap 1 --color-jitter 0.0

@@ -1,4 +1,6 @@
 import csv
+import sys
+sys.path.insert(0, ".")
 import random
 from pathlib import Path
 import numpy as np
@@ -72,25 +74,23 @@ def evaluate():
     train_att = np.zeros((len(train_records), len(train_att_map)))
     for row, r in enumerate(train_records):
         train_cat[row, train_cat_map[r["category_id"]]] = 1
-        for a in r["attribute_ids"]: train_att[row, train_att_map[a]] = 1
+        for a in r["attribute_ids"]:
+            train_att[row, train_att_map[a]] = 1
     base_cat = baseline(train_cat, len(cat_true))
     base_att = baseline(train_att, len(att_true))
 
-    # attribute cutoff chosen on the validation split, never on test
     val = FashionDataset(validation_records(train_records), Path(TRAIN_IMAGES), train_cat_map, train_att_map, transform, training=False)
     _, _, val_att_probs, val_att_true = run_model(model, DataLoader(val, batch_size=32), device)
     cutoff = max(np.arange(0.05, 0.55, 0.05), key=lambda t: macro(val_att_true, val_att_probs >= t))
     
-    # 2. updated scoring: one category per garment, attribute cutoff from validation, only labels in the test set
     cat_pred, att_pred = top_choice(cat_probs), att_probs >= cutoff
     print(f"Evaluated {len(records)} garment crops from {len({r['file_name'] for r in records})} images")
     print(f"Top category (attribute cutoff {cutoff:.2f} from validation):")
-    print(f"  Categories: VGG macro-F1 {macro(cat_true, cat_pred):.4f}, baseline {macro(cat_true, base_cat):.4f} | "
-          f"{MIN_EXAMPLES}+ test examples {macro(cat_true, cat_pred, MIN_EXAMPLES):.4f} | accuracy {micro(cat_true, cat_pred):.4f}")
-    print(f"  Attributes: VGG macro-F1 {macro(att_true, att_pred):.4f}, baseline {macro(att_true, base_att):.4f} | "
-          f"{MIN_EXAMPLES}+ test examples {macro(att_true, att_pred, MIN_EXAMPLES):.4f} | micro-F1 {micro(att_true, att_pred):.4f}")
+    print(f"  Categories: VGG macro-F1 {macro(cat_true, cat_pred):.4f}, baseline {macro(cat_true, base_cat):.4f}")
+    print(f"  Attributes: VGG macro-F1 {macro(att_true, att_pred):.4f}, baseline {macro(att_true, base_att):.4f}")
 
-    with open("per_label_f1.csv", "w", newline="") as f:
+    Path("evaluation/results").mkdir(parents=True, exist_ok=True)
+    with open("evaluation/results/per_label_f1.csv", "w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(["label", "type", "f1", "TN", "FP", "FN", "TP"])
         for kind, names, true, pred in (
@@ -101,7 +101,6 @@ def evaluate():
             for name, f1, matrix in zip(names, f1s, multilabel_confusion_matrix(true, pred)):
                 writer.writerow([name, kind, round(f1, 4), *matrix.ravel()])
 
-    # 3 test garments with the most mistakes
     worst = np.lexsort(((att_true != att_pred).sum(axis=1), (cat_true != cat_pred).sum(axis=1)))[::-1][:3]
     for i in worst:
         true_names = [cat_names[j] for j in np.flatnonzero(cat_true[i])]

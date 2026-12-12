@@ -1,0 +1,7 @@
+Model,Cutoff,Type macro-F1,Attr macro-F1
+Baseline,-,0.0184,0.0085
+VGG11,0.10,0.6179,0.1817
+ResNet-50,0.10,0.7406,0.24
+VGG11 + ResNet-50 (average),0.10,0.7287,0.2279
+VGG11 + ResNet-50 (one weight),0.10,0.7448,0.24
+VGG11 + ResNet-50 (per-label weights),0.10,0.7583,0.2395

@@ -1,0 +1,296 @@
+label,type,test_examples,VGG11,ResNet-50,VGG11 + ResNet-50 (average),VGG11 + ResNet-50 (one weight),VGG11 + ResNet-50 (per-label weights),resnet_minus_vgg
+"shirt, blouse",category,102,0.5291,0.6486,0.6737,0.6486,0.6562,0.1195
+"top, t-shirt, sweatshirt",category,475,0.8059,0.8538,0.8641,0.8556,0.8608,0.0479
+sweater,category,21,0.069,0.5581,0.5,0.5581,0.5714,0.4891
+cardigan,category,12,0.2222,0.2581,0.2609,0.2759,0.3478,0.0359
+jacket,category,183,0.7132,0.7879,0.7935,0.7879,0.8098,0.0747
+vest,category,22,0.6061,0.5641,0.6667,0.6,0.65,-0.042
+pants,category,314,0.8825,0.9203,0.9273,0.9203,0.9218,0.0378
+shorts,category,106,0.7879,0.8333,0.84,0.8374,0.8627,0.0454
+skirt,category,162,0.8173,0.8589,0.8701,0.8623,0.8735,0.0416
+coat,category,104,0.6244,0.729,0.6923,0.729,0.717,0.1046
+dress,category,508,0.8737,0.9141,0.9162,0.9193,0.9231,0.0404
+jumpsuit,category,21,0.4,0.6667,0.6667,0.65,0.65,0.2667
+cape,category,5,0.0,0.4444,0.0,0.4444,0.4444,0.4444
+glasses,category,123,0.9256,0.9717,0.9714,0.9717,0.9714,0.0461
+hat,category,73,0.8633,0.8732,0.8889,0.8811,0.8714,0.0099
+"headband, head covering, hair accessory",category,86,0.8161,0.8421,0.8876,0.8471,0.8772,0.026
+tie,category,3,0.75,0.6,0.6,0.6,0.6667,-0.15
+glove,category,29,0.4375,0.7018,0.7,0.7241,0.7,0.2643
+watch,category,73,0.9139,0.8811,0.9306,0.8811,0.9379,-0.0328
+belt,category,156,0.8127,0.8187,0.8418,0.8235,0.8615,0.006
+leg warmer,category,14,0.0,0.1333,0.0,0.1333,0.1333,0.1333
+"tights, stockings",category,121,0.8755,0.8604,0.9012,0.8604,0.8669,-0.0151
+sock,category,61,0.6406,0.7241,0.7227,0.7304,0.735,0.0835
+shoe,category,1506,0.963,0.9749,0.976,0.9759,0.9776,0.0119
+"bag, wallet",category,214,0.8398,0.877,0.8998,0.8811,0.894,0.0372
+scarf,category,48,0.5152,0.7013,0.6842,0.7105,0.6933,0.1861
+umbrella,category,5,0.0,1.0,1.0,1.0,1.0,1.0
+classic (t-shirt),attribute,140,0.4679,0.6282,0.5833,0.6282,0.6282,0.1603
+polo (shirt),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+undershirt,attribute,12,0.0513,0.0588,0.0606,0.0588,0.0667,0.0075
+henley (shirt),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+ringer (t-shirt),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+raglan (t-shirt),attribute,6,0.0,0.1667,0.0,0.1667,0.1667,0.1667
+sailor (shirt),attribute,6,0.2667,0.25,0.375,0.25,0.25,-0.0167
+crop (top),attribute,46,0.4348,0.5812,0.5766,0.5812,0.5766,0.1464
+halter (top),attribute,20,0.4186,0.3922,0.4737,0.3922,0.4211,-0.0264
+camisole,attribute,46,0.3404,0.3694,0.3919,0.3694,0.3893,0.029
+tank (top),attribute,78,0.4519,0.5113,0.4846,0.5113,0.4846,0.0594
+peasant (top),attribute,10,0.125,0.3,0.3529,0.3,0.3529,0.175
+tube (top),attribute,17,0.4286,0.4348,0.4545,0.4348,0.4889,0.0062
+tunic (top),attribute,14,0.0952,0.0,0.0,0.0,0.0,-0.0952
+smock (top),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+hoodie,attribute,7,0.0,0.2105,0.2105,0.2105,0.2105,0.2105
+blazer,attribute,67,0.4509,0.6131,0.586,0.6131,0.6573,0.1622
+pea (jacket),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+puffer (jacket),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+biker (jacket),attribute,37,0.4715,0.5882,0.5536,0.5882,0.5882,0.1167
+trucker (jacket),attribute,17,0.5098,0.6486,0.6667,0.6486,0.6486,0.1388
+bomber (jacket),attribute,9,0.0,0.2308,0.1538,0.2308,0.1538,0.2308
+safari (jacket),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+norfolk (jacket),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+classic military (jacket),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+track (jacket),attribute,16,0.0,0.0,0.0,0.0,0.0,0.0
+windbreaker,attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+chanel (jacket),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+bolero,attribute,5,0.2857,0.3636,0.4444,0.3636,0.3636,0.0779
+tuxedo (jacket),attribute,1,0.5,0.5,0.4,0.5,0.5,0.0
+varsity (jacket),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+crop (jacket),attribute,1,0.0,0.5,0.0,0.5,0.5,0.5
+jeans,attribute,109,0.6288,0.7833,0.7279,0.7833,0.7833,0.1545
+sweatpants,attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+leggings,attribute,90,0.55,0.652,0.623,0.652,0.652,0.102
+hip-huggers (pants),attribute,4,0.5,0.4,0.4444,0.4,0.4,-0.1
+cargo (pants),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+culottes,attribute,6,0.1818,0.4348,0.5556,0.4348,0.4762,0.253
+capri (pants),attribute,3,0.2,0.1667,0.2,0.1667,0.1667,-0.0333
+harem (pants),attribute,3,0.0,0.4,0.0,0.4,0.4,0.4
+sailor (pants),attribute,25,0.3462,0.4583,0.5106,0.4583,0.4681,0.1121
+peg (pants),attribute,11,0.2143,0.2353,0.24,0.2353,0.25,0.021
+camo (pants),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+track (pants),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+crop (pants),attribute,8,0.1538,0.1538,0.2353,0.1538,0.1538,0.0
+short (shorts),attribute,65,0.6512,0.7101,0.7093,0.7101,0.7059,0.0589
+bermuda (shorts),attribute,7,0.5714,0.6,0.6667,0.6,0.6,0.0286
+trunks,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+roll-up (shorts),attribute,4,0.1,0.1667,0.1053,0.1667,0.1667,0.0667
+tie-up (shorts),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+culotte (shorts),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+lounge (shorts),attribute,9,0.1111,0.0714,0.087,0.0714,0.0714,-0.0397
+kilt,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+wrap (skirt),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+skater (skirt),attribute,15,0.4737,0.3556,0.4211,0.3556,0.3721,-0.1181
+hobble (skirt),attribute,9,0.3243,0.3404,0.3913,0.3404,0.3556,0.0161
+sheath (skirt),attribute,65,0.5683,0.6395,0.6064,0.6395,0.6136,0.0712
+ball gown (skirt),attribute,3,0.2222,0.375,0.5455,0.375,0.375,0.1528
+gypsy (skirt),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+rah-rah (skirt),attribute,12,0.2857,0.4211,0.2857,0.4211,0.4211,0.1354
+prairie (skirt),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+accordion (skirt),attribute,6,0.2857,0.4286,0.25,0.4286,0.4286,0.1429
+sarong (skirt),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+tulip (skirt),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+dirndl (skirt),attribute,18,0.4074,0.4348,0.3846,0.4348,0.4,0.0274
+blanket (coat),attribute,22,0.3226,0.303,0.339,0.303,0.303,-0.0196
+parka,attribute,5,0.0,0.0,0.0,0.0,0.0,0.0
+trench (coat),attribute,12,0.0952,0.1739,0.1905,0.1739,0.25,0.0787
+pea (coat),attribute,8,0.3529,0.32,0.381,0.32,0.3529,-0.0329
+shearling (coat),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+teddy bear (coat),attribute,3,0.0,0.1429,0.1111,0.1429,0.1429,0.1429
+puffer (coat),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+duster (coat),attribute,5,0.0,0.2857,0.0,0.2857,0.2857,0.2857
+raincoat,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+kimono,attribute,6,0.0,0.0,0.0,0.0,0.0,0.0
+robe,attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+dress (coat ),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+duffle (coat),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+wrap (coat),attribute,5,0.2,0.2857,0.3636,0.2857,0.2857,0.0857
+military (coat),attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+swing (coat),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+halter (dress),attribute,18,0.0,0.209,0.3,0.209,0.25,0.209
+wrap (dress),attribute,6,0.0,0.2222,0.2857,0.2222,0.2222,0.2222
+chemise (dress),attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+slip (dress),attribute,29,0.0588,0.3137,0.2105,0.3137,0.3137,0.2549
+jumper (dress),attribute,27,0.0,0.0,0.0,0.0,0.0,0.0
+shift (dress),attribute,48,0.3102,0.3487,0.3704,0.3487,0.3763,0.0385
+sheath (dress),attribute,50,0.3628,0.3867,0.41,0.3867,0.3957,0.0239
+shirt (dress),attribute,17,0.359,0.4545,0.4324,0.4545,0.4103,0.0955
+sundress,attribute,8,0.0,0.1429,0.0,0.1429,0.1429,0.1429
+kaftan,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+bodycon (dress),attribute,49,0.3939,0.5441,0.5075,0.5441,0.4853,0.1502
+nightgown,attribute,10,0.0,0.0,0.0,0.0,0.0,0.0
+gown,attribute,97,0.6081,0.6392,0.6164,0.6392,0.6138,0.0311
+sweater (dress),attribute,12,0.087,0.375,0.2609,0.375,0.2667,0.288
+tea (dress),attribute,2,0.0,0.3333,0.6667,0.3333,0.3333,0.3333
+blouson (dress),attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+tunic (dress),attribute,24,0.0571,0.1975,0.0968,0.1975,0.1795,0.1404
+skater (dress),attribute,42,0.4531,0.5946,0.5641,0.5946,0.5812,0.1415
+asymmetrical,attribute,76,0.1769,0.3455,0.3057,0.3455,0.3158,0.1686
+symmetrical,attribute,1894,0.9131,0.9451,0.9235,0.9451,0.9451,0.032
+circle,attribute,46,0.3733,0.368,0.3609,0.368,0.352,-0.0053
+flare,attribute,22,0.35,0.3529,0.3333,0.3529,0.3333,0.0029
+fit and flare,attribute,60,0.3398,0.3934,0.3629,0.3934,0.3698,0.0536
+trumpet,attribute,34,0.2857,0.2769,0.2899,0.2769,0.303,-0.0088
+mermaid,attribute,18,0.4058,0.4857,0.4638,0.4857,0.4928,0.0799
+balloon,attribute,5,0.0,0.0,0.0,0.0,0.0,0.0
+bell,attribute,32,0.2133,0.2941,0.2,0.2941,0.2941,0.0808
+bell bottom,attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+bootcut,attribute,16,0.4,0.3871,0.4667,0.3871,0.4667,-0.0129
+peg,attribute,26,0.2326,0.1856,0.2963,0.1856,0.1957,-0.047
+pencil,attribute,133,0.4789,0.5547,0.5183,0.5547,0.5547,0.0758
+straight,attribute,236,0.4221,0.4504,0.4352,0.4504,0.4504,0.0283
+a-line,attribute,101,0.2842,0.3388,0.3184,0.3388,0.3281,0.0546
+tent,attribute,24,0.0645,0.25,0.3077,0.25,0.2778,0.1855
+baggy,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+wide leg,attribute,33,0.3636,0.404,0.4304,0.404,0.4167,0.0404
+high low,attribute,18,0.3673,0.3429,0.381,0.3429,0.381,-0.0244
+curved (fit),attribute,12,0.0,0.2353,0.0,0.2353,0.2353,0.2353
+tight (fit),attribute,436,0.4984,0.5784,0.5417,0.5784,0.5784,0.08
+regular (fit),attribute,630,0.5573,0.609,0.5839,0.609,0.609,0.0517
+loose (fit),attribute,218,0.3761,0.4314,0.4231,0.4314,0.4314,0.0553
+oversized,attribute,19,0.1176,0.1,0.1481,0.1,0.1,-0.0176
+empire waistline,attribute,35,0.0,0.1429,0.0,0.1429,0.1429,0.1429
+dropped waistline,attribute,91,0.2748,0.4596,0.381,0.4596,0.3309,0.1848
+high waist,attribute,304,0.3622,0.3931,0.3883,0.3931,0.3931,0.0309
+normal waist,attribute,600,0.445,0.4695,0.4537,0.4695,0.4695,0.0245
+low waist,attribute,57,0.2367,0.2803,0.2765,0.2803,0.2803,0.0436
+basque (wasitline),attribute,16,0.0,0.0,0.0,0.0,0.0,0.0
+no waistline,attribute,524,0.575,0.624,0.5943,0.624,0.624,0.049
+above-the-hip (length),attribute,505,0.6756,0.7195,0.7,0.7195,0.7195,0.0439
+hip (length),attribute,144,0.2979,0.3465,0.3181,0.3465,0.3465,0.0486
+micro (length),attribute,104,0.3909,0.5053,0.5082,0.5053,0.5082,0.1144
+mini (length),attribute,336,0.5548,0.6198,0.5802,0.6198,0.6198,0.065
+above-the-knee (length),attribute,84,0.2769,0.2596,0.2646,0.2596,0.2575,-0.0173
+knee (length),attribute,66,0.2392,0.3436,0.3127,0.3436,0.3343,0.1044
+below the knee (length),attribute,47,0.1832,0.2614,0.2609,0.2614,0.274,0.0782
+midi,attribute,71,0.3226,0.3782,0.4088,0.3782,0.3957,0.0556
+maxi (length),attribute,256,0.662,0.7138,0.6975,0.7138,0.7138,0.0518
+floor (length),attribute,119,0.6426,0.6667,0.6623,0.6667,0.6756,0.0241
+sleeveless,attribute,9,0.0,0.0,0.0,0.0,0.0,0.0
+short (length),attribute,174,0.5356,0.747,0.6752,0.747,0.747,0.2114
+elbow-length,attribute,72,0.2234,0.3061,0.2766,0.3061,0.2995,0.0827
+three quarter (length),attribute,89,0.2371,0.34,0.2797,0.34,0.34,0.1029
+wrist-length,attribute,476,0.673,0.8039,0.7196,0.8039,0.8039,0.1309
+regular (collar),attribute,65,0.2651,0.4025,0.3607,0.4025,0.3975,0.1374
+shirt (collar),attribute,118,0.4211,0.5653,0.4729,0.5653,0.5653,0.1442
+polo (collar),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+banded (collar),attribute,14,0.0,0.2439,0.1143,0.2439,0.1143,0.2439
+mandarin (collar),attribute,14,0.0,0.0,0.0,0.0,0.0,0.0
+peter pan (collar),attribute,15,0.0,0.0,0.0,0.0,0.0,0.0
+bow (collar),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+stand-away (collar),attribute,43,0.0,0.0,0.0,0.0,0.0,0.0
+oversized (collar),attribute,11,0.0,0.0,0.0,0.0,0.0,0.0
+notched (lapel),attribute,90,0.3387,0.4148,0.4085,0.4148,0.4133,0.0761
+peak (lapel),attribute,12,0.1778,0.1429,0.1951,0.1429,0.1905,-0.0349
+shawl (lapel),attribute,35,0.1471,0.2254,0.2258,0.2254,0.2254,0.0783
+napoleon (lapel),attribute,41,0.2092,0.3243,0.2727,0.3243,0.2727,0.1151
+oversized (lapel),attribute,29,0.1754,0.3284,0.4151,0.3284,0.3284,0.153
+collarless,attribute,19,0.0,0.0588,0.0,0.0588,0.0,0.0588
+asymmetric (neckline),attribute,27,0.0976,0.1111,0.093,0.1111,0.1277,0.0135
+crew (neck),attribute,22,0.2381,0.1667,0.2759,0.1667,0.2759,-0.0714
+round (neck),attribute,251,0.3504,0.4515,0.4254,0.4515,0.4515,0.1011
+v-neck,attribute,104,0.2842,0.3486,0.3448,0.3486,0.3402,0.0644
+surplice (neck),attribute,6,0.0,0.1,0.1429,0.1,0.1176,0.1
+oval (neck),attribute,153,0.289,0.4068,0.3681,0.4068,0.4043,0.1178
+u-neck,attribute,49,0.1928,0.2542,0.22,0.2542,0.2617,0.0614
+sweetheart (neckline),attribute,64,0.3354,0.4121,0.4,0.4121,0.4064,0.0767
+queen anne (neck),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+boat (neck),attribute,63,0.3046,0.3736,0.3974,0.3736,0.3952,0.069
+scoop (neck),attribute,93,0.2416,0.2297,0.223,0.2297,0.2297,-0.0119
+square (neckline),attribute,23,0.0,0.16,0.0833,0.16,0.16,0.16
+plunging (neckline),attribute,32,0.1905,0.404,0.4615,0.404,0.4337,0.2135
+halter (neck),attribute,17,0.0,0.087,0.0667,0.087,0.0606,0.087
+crossover (neck),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+choker (neck),attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+high (neck),attribute,13,0.0645,0.1818,0.16,0.1818,0.1739,0.1173
+turtle (neck),attribute,43,0.1944,0.4416,0.3514,0.4416,0.4054,0.2472
+cowl (neck),attribute,8,0.0,0.0,0.0,0.0,0.0,0.0
+straight across (neck),attribute,93,0.3619,0.4645,0.4631,0.4645,0.4734,0.1026
+illusion (neck),attribute,9,0.0,0.0,0.0,0.0,0.0,0.0
+off-the-shoulder,attribute,22,0.2308,0.5455,0.5556,0.5455,0.5556,0.3147
+one shoulder,attribute,13,0.0,0.32,0.2857,0.32,0.3333,0.32
+set-in sleeve,attribute,507,0.6383,0.7373,0.6795,0.7373,0.7373,0.099
+dropped-shoulder sleeve,attribute,50,0.1949,0.2083,0.2346,0.2083,0.227,0.0134
+raglan (sleeve),attribute,17,0.1143,0.0938,0.0465,0.0938,0.0541,-0.0205
+cap (sleeve),attribute,69,0.4,0.5057,0.4937,0.5057,0.5096,0.1057
+tulip (sleeve),attribute,13,0.0,0.0,0.0,0.0,0.0,0.0
+puff (sleeve),attribute,34,0.0,0.1053,0.0,0.1053,0.0,0.1053
+bell (sleeve),attribute,19,0.0,0.1,0.0,0.1,0.1,0.1
+circular flounce (sleeve),attribute,8,0.0,0.0,0.0,0.0,0.0,0.0
+poet (sleeve),attribute,5,0.0,0.0,0.0,0.0,0.0,0.0
+"dolman (sleeve), batwing (sleeve)",attribute,27,0.0625,0.0889,0.0571,0.0889,0.093,0.0264
+bishop (sleeve),attribute,8,0.0,0.0,0.0,0.0,0.0,0.0
+leg of mutton (sleeve),attribute,9,0.0,0.0,0.0,0.0,0.0,0.0
+kimono (sleeve),attribute,3,0.0,0.1538,0.2222,0.1538,0.2,0.1538
+cargo (pocket),attribute,8,0.0,0.0,0.0,0.0,0.0,0.0
+patch (pocket),attribute,119,0.2201,0.3309,0.2903,0.3309,0.3309,0.1108
+welt (pocket),attribute,54,0.2692,0.2963,0.301,0.2963,0.2981,0.0271
+kangaroo (pocket),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+seam (pocket),attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+slash (pocket),attribute,116,0.2273,0.2892,0.2946,0.2892,0.2878,0.0619
+curved (pocket),attribute,162,0.3793,0.4528,0.4278,0.4528,0.4528,0.0735
+flap (pocket),attribute,105,0.3041,0.4574,0.3882,0.4574,0.4574,0.1533
+single breasted,attribute,231,0.4621,0.6087,0.5125,0.6087,0.6087,0.1466
+double breasted,attribute,27,0.2985,0.459,0.4062,0.459,0.4746,0.1605
+lace up,attribute,14,0.0,0.0,0.0,0.0,0.0,0.0
+wrapping,attribute,17,0.0635,0.12,0.0964,0.12,0.12,0.0565
+zip-up,attribute,493,0.5379,0.6137,0.5704,0.6137,0.6137,0.0758
+fly (opening),attribute,297,0.709,0.7775,0.7473,0.7775,0.7775,0.0685
+buckled (opening),attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+toggled (opening),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+no opening,attribute,50,0.1107,0.1351,0.1421,0.1351,0.1444,0.0244
+plastic,attribute,54,0.2256,0.3537,0.3308,0.3537,0.3537,0.1281
+rubber,attribute,9,0.0,0.0,0.0,0.0,0.0,0.0
+metal,attribute,18,0.0,0.0,0.0,0.0,0.0,0.0
+feather,attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+gem,attribute,27,0.2353,0.3607,0.3509,0.3607,0.3509,0.1254
+fur,attribute,29,0.2857,0.4771,0.5208,0.4771,0.5376,0.1914
+suede,attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+crocodile,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+snakeskin,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+wood,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+no non-textile material,attribute,1777,0.881,0.9134,0.8896,0.9134,0.9134,0.0324
+burnout,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+distressed,attribute,33,0.3864,0.3368,0.3871,0.3368,0.3871,-0.0496
+washed,attribute,132,0.5845,0.6892,0.6708,0.6892,0.6892,0.1047
+embossed,attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+frayed,attribute,21,0.3929,0.4839,0.4762,0.4839,0.4839,0.091
+printed,attribute,105,0.221,0.2784,0.2516,0.2784,0.2784,0.0574
+ruched,attribute,35,0.1194,0.0879,0.1096,0.0879,0.1081,-0.0315
+quilted,attribute,13,0.0,0.2857,0.1176,0.2857,0.1053,0.2857
+pleat,attribute,97,0.237,0.2534,0.2634,0.2534,0.2581,0.0164
+gathering,attribute,154,0.3242,0.3784,0.378,0.3784,0.3784,0.0542
+smocking,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+tiered,attribute,16,0.0,0.2069,0.1,0.2069,0.2069,0.2069
+cutout,attribute,12,0.0,0.0,0.0,0.0,0.0,0.0
+slit,attribute,30,0.2921,0.3619,0.3261,0.3619,0.3301,0.0698
+perforated,attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+lining,attribute,75,0.1909,0.2233,0.2065,0.2233,0.2233,0.0324
+applique(a),attribute,66,0.2517,0.2597,0.2517,0.2597,0.2597,0.008
+bead(a),attribute,18,0.2093,0.1606,0.1869,0.1606,0.1869,-0.0487
+rivet(a),attribute,47,0.0,0.0784,0.0,0.0784,0.0,0.0784
+sequin(a),attribute,11,0.0,0.0,0.0,0.0,0.0,0.0
+no special manufacturing technique,attribute,1135,0.6839,0.7181,0.6958,0.7181,0.7181,0.0342
+plain (pattern),attribute,1547,0.8408,0.8711,0.8502,0.8711,0.8711,0.0303
+abstract,attribute,81,0.2133,0.2156,0.2597,0.2156,0.2133,0.0023
+cartoon,attribute,23,0.0385,0.1754,0.1667,0.1754,0.1754,0.1369
+"letters, numbers",attribute,9,0.0952,0.1176,0.1231,0.1176,0.1143,0.0224
+camouflage,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+check,attribute,54,0.2081,0.5909,0.507,0.5909,0.5891,0.3828
+dot,attribute,41,0.1538,0.1639,0.1935,0.1639,0.1967,0.0101
+fair isle,attribute,10,0.0,0.0,0.0,0.0,0.0,0.0
+floral,attribute,125,0.3034,0.3898,0.3722,0.3898,0.3898,0.0864
+geometric,attribute,58,0.1678,0.1235,0.2136,0.1235,0.1235,-0.0443
+paisley,attribute,19,0.0,0.0,0.0,0.0,0.0,0.0
+stripe,attribute,95,0.2935,0.5203,0.4819,0.5203,0.5263,0.2268
+houndstooth (pattern),attribute,6,0.0,0.0,0.0,0.0,0.0,0.0
+herringbone (pattern),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+chevron,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+argyle,attribute,2,0.0,0.0,0.0,0.0,0.0,0.0
+leopard,attribute,7,0.0,0.0,0.0,0.0,0.0,0.0
+snakeskin (pattern),attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+cheetah,attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+peacock,attribute,1,0.0,0.0,0.0,0.0,0.0,0.0
+zebra,attribute,4,0.0,0.0,0.0,0.0,0.0,0.0
+toile de jouy,attribute,3,0.0,0.0,0.0,0.0,0.0,0.0
+plant,attribute,8,0.0,0.0,0.0,0.0,0.0,0.0

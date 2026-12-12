@@ -1,0 +1,322 @@
+label,type,validation_examples,vgg11_weight,resnet50_weight,source
+"shirt, blouse",category,614,0.3,0.7,own
+"top, t-shirt, sweatshirt",category,1619,0.3,0.7,own
+sweater,category,167,0.3,0.7,own
+cardigan,category,101,0.6,0.4,own
+jacket,category,816,0.5,0.5,own
+vest,category,69,0.2,0.8,own
+pants,category,1259,0.1,0.9,own
+shorts,category,254,0.1,0.9,own
+skirt,category,504,0.8,0.2,own
+coat,category,335,0.2,0.8,own
+dress,category,1876,0.1,0.9,own
+jumpsuit,category,79,0.2,0.8,own
+cape,category,9,0.1,0.9,overall (<20 validation examples)
+glasses,category,462,0.6,0.4,own
+hat,category,234,0.9,0.1,own
+"headband, head covering, hair accessory",category,291,0.4,0.6,own
+tie,category,160,0.6,0.4,own
+glove,category,129,0.1,0.9,own
+watch,category,297,0.8,0.2,own
+belt,category,649,0.9,0.1,own
+leg warmer,category,15,0.1,0.9,overall (<20 validation examples)
+"tights, stockings",category,446,0.0,1.0,own
+sock,category,183,0.0,1.0,own
+shoe,category,4543,0.0,1.0,own
+"bag, wallet",category,714,0.8,0.2,own
+scarf,category,151,0.5,0.5,own
+umbrella,category,12,0.1,0.9,overall (<20 validation examples)
+classic (t-shirt),attribute,526,0.0,1.0,own
+polo (shirt),attribute,15,0.0,1.0,overall (<20 validation examples)
+undershirt,attribute,59,0.3,0.7,own
+henley (shirt),attribute,5,0.0,1.0,overall (<20 validation examples)
+ringer (t-shirt),attribute,7,0.0,1.0,overall (<20 validation examples)
+raglan (t-shirt),attribute,15,0.0,1.0,overall (<20 validation examples)
+rugby (shirt),attribute,6,0.0,1.0,overall (<20 validation examples)
+sailor (shirt),attribute,27,0.1,0.9,own
+crop (top),attribute,95,0.5,0.5,own
+halter (top),attribute,46,0.7,0.3,own
+camisole,attribute,94,0.6,0.4,own
+tank (top),attribute,213,0.5,0.5,own
+peasant (top),attribute,27,0.5,0.5,own
+tube (top),attribute,56,0.7,0.3,own
+tunic (top),attribute,47,0.0,1.0,own
+smock (top),attribute,7,0.0,1.0,overall (<20 validation examples)
+hoodie,attribute,37,0.5,0.5,own
+blazer,attribute,318,0.2,0.8,own
+pea (jacket),attribute,5,0.0,1.0,overall (<20 validation examples)
+puffer (jacket),attribute,14,0.0,1.0,overall (<20 validation examples)
+biker (jacket),attribute,116,0.0,1.0,own
+trucker (jacket),attribute,51,0.0,1.0,own
+bomber (jacket),attribute,30,0.6,0.4,own
+anorak,attribute,2,0.0,1.0,overall (<20 validation examples)
+safari (jacket),attribute,10,0.0,1.0,overall (<20 validation examples)
+mao (jacket),attribute,0,0.0,1.0,overall (<20 validation examples)
+nehru (jacket),attribute,3,0.0,1.0,overall (<20 validation examples)
+norfolk (jacket),attribute,12,0.0,1.0,overall (<20 validation examples)
+classic military (jacket),attribute,4,0.0,1.0,overall (<20 validation examples)
+track (jacket),attribute,20,0.9,0.1,own
+windbreaker,attribute,6,0.0,1.0,overall (<20 validation examples)
+chanel (jacket),attribute,9,0.0,1.0,overall (<20 validation examples)
+bolero,attribute,12,0.0,1.0,overall (<20 validation examples)
+tuxedo (jacket),attribute,34,0.0,1.0,own
+varsity (jacket),attribute,11,0.0,1.0,overall (<20 validation examples)
+crop (jacket),attribute,13,0.0,1.0,overall (<20 validation examples)
+jeans,attribute,374,0.0,1.0,own
+sweatpants,attribute,7,0.0,1.0,overall (<20 validation examples)
+leggings,attribute,169,0.0,1.0,own
+hip-huggers (pants),attribute,14,0.0,1.0,overall (<20 validation examples)
+cargo (pants),attribute,6,0.0,1.0,overall (<20 validation examples)
+culottes,attribute,20,0.3,0.7,own
+capri (pants),attribute,16,0.0,1.0,overall (<20 validation examples)
+harem (pants),attribute,6,0.0,1.0,overall (<20 validation examples)
+sailor (pants),attribute,27,0.3,0.7,own
+jodhpur,attribute,11,0.0,1.0,overall (<20 validation examples)
+peg (pants),attribute,23,0.6,0.4,own
+camo (pants),attribute,3,0.0,1.0,overall (<20 validation examples)
+track (pants),attribute,5,0.0,1.0,overall (<20 validation examples)
+crop (pants),attribute,33,0.0,1.0,own
+short (shorts),attribute,134,0.1,0.9,own
+booty (shorts),attribute,3,0.0,1.0,overall (<20 validation examples)
+bermuda (shorts),attribute,19,0.0,1.0,overall (<20 validation examples)
+cargo (shorts),attribute,2,0.0,1.0,overall (<20 validation examples)
+trunks,attribute,4,0.0,1.0,overall (<20 validation examples)
+boardshorts,attribute,4,0.0,1.0,overall (<20 validation examples)
+skort,attribute,1,0.0,1.0,overall (<20 validation examples)
+roll-up (shorts),attribute,19,0.0,1.0,overall (<20 validation examples)
+tie-up (shorts),attribute,10,0.0,1.0,overall (<20 validation examples)
+culotte (shorts),attribute,11,0.0,1.0,overall (<20 validation examples)
+lounge (shorts),attribute,13,0.0,1.0,overall (<20 validation examples)
+bloomers,attribute,3,0.0,1.0,overall (<20 validation examples)
+tutu (skirt),attribute,5,0.0,1.0,overall (<20 validation examples)
+kilt,attribute,3,0.0,1.0,overall (<20 validation examples)
+wrap (skirt),attribute,10,0.0,1.0,overall (<20 validation examples)
+skater (skirt),attribute,35,0.1,0.9,own
+cargo (skirt),attribute,1,0.0,1.0,overall (<20 validation examples)
+hobble (skirt),attribute,37,0.6,0.4,own
+sheath (skirt),attribute,184,0.2,0.8,own
+ball gown (skirt),attribute,10,0.0,1.0,overall (<20 validation examples)
+gypsy (skirt),attribute,7,0.0,1.0,overall (<20 validation examples)
+rah-rah (skirt),attribute,15,0.0,1.0,overall (<20 validation examples)
+prairie (skirt),attribute,4,0.0,1.0,overall (<20 validation examples)
+flamenco (skirt),attribute,0,0.0,1.0,overall (<20 validation examples)
+accordion (skirt),attribute,6,0.0,1.0,overall (<20 validation examples)
+sarong (skirt),attribute,2,0.0,1.0,overall (<20 validation examples)
+tulip (skirt),attribute,2,0.0,1.0,overall (<20 validation examples)
+dirndl (skirt),attribute,38,0.7,0.3,own
+godet (skirt),attribute,2,0.0,1.0,overall (<20 validation examples)
+blanket (coat),attribute,45,0.0,1.0,own
+parka,attribute,14,0.0,1.0,overall (<20 validation examples)
+trench (coat),attribute,25,0.2,0.8,own
+pea (coat),attribute,26,0.7,0.3,own
+shearling (coat),attribute,6,0.0,1.0,overall (<20 validation examples)
+teddy bear (coat),attribute,7,0.0,1.0,overall (<20 validation examples)
+puffer (coat),attribute,8,0.0,1.0,overall (<20 validation examples)
+duster (coat),attribute,7,0.0,1.0,overall (<20 validation examples)
+raincoat,attribute,0,0.0,1.0,overall (<20 validation examples)
+kimono,attribute,7,0.0,1.0,overall (<20 validation examples)
+robe,attribute,3,0.0,1.0,overall (<20 validation examples)
+dress (coat ),attribute,9,0.0,1.0,overall (<20 validation examples)
+duffle (coat),attribute,4,0.0,1.0,overall (<20 validation examples)
+wrap (coat),attribute,20,0.1,0.9,own
+military (coat),attribute,7,0.0,1.0,overall (<20 validation examples)
+swing (coat),attribute,3,0.0,1.0,overall (<20 validation examples)
+halter (dress),attribute,62,0.7,0.3,own
+wrap (dress),attribute,14,0.0,1.0,overall (<20 validation examples)
+chemise (dress),attribute,4,0.0,1.0,overall (<20 validation examples)
+slip (dress),attribute,44,0.0,1.0,own
+cheongsams,attribute,0,0.0,1.0,overall (<20 validation examples)
+jumper (dress),attribute,34,1.0,0.0,own
+shift (dress),attribute,145,0.4,0.6,own
+sheath (dress),attribute,210,0.2,0.8,own
+shirt (dress),attribute,49,0.4,0.6,own
+sundress,attribute,25,0.0,1.0,own
+kaftan,attribute,14,0.0,1.0,overall (<20 validation examples)
+bodycon (dress),attribute,103,0.6,0.4,own
+nightgown,attribute,5,0.0,1.0,overall (<20 validation examples)
+gown,attribute,529,0.6,0.4,own
+sweater (dress),attribute,29,0.2,0.8,own
+tea (dress),attribute,5,0.0,1.0,overall (<20 validation examples)
+blouson (dress),attribute,26,0.0,1.0,own
+tunic (dress),attribute,85,0.1,0.9,own
+skater (dress),attribute,156,0.4,0.6,own
+asymmetrical,attribute,216,0.3,0.7,own
+symmetrical,attribute,6019,0.0,1.0,own
+peplum,attribute,27,0.2,0.8,own
+circle,attribute,153,0.2,0.8,own
+flare,attribute,107,0.5,0.5,own
+fit and flare,attribute,377,0.6,0.4,own
+trumpet,attribute,76,0.1,0.9,own
+mermaid,attribute,60,0.2,0.8,own
+balloon,attribute,17,0.0,1.0,overall (<20 validation examples)
+bell,attribute,84,0.1,0.9,own
+bell bottom,attribute,3,0.0,1.0,overall (<20 validation examples)
+bootcut,attribute,30,0.4,0.6,own
+peg,attribute,98,0.1,0.9,own
+pencil,attribute,384,0.0,1.0,own
+straight,attribute,658,0.0,1.0,own
+a-line,attribute,411,0.3,0.7,own
+tent,attribute,35,0.6,0.4,own
+baggy,attribute,10,0.0,1.0,overall (<20 validation examples)
+wide leg,attribute,68,0.8,0.2,own
+high low,attribute,69,0.5,0.5,own
+curved (fit),attribute,19,0.0,1.0,overall (<20 validation examples)
+tight (fit),attribute,1298,0.0,1.0,own
+regular (fit),attribute,2444,0.0,1.0,own
+loose (fit),attribute,501,0.0,1.0,own
+oversized,attribute,64,0.0,1.0,own
+empire waistline,attribute,37,0.0,1.0,own
+dropped waistline,attribute,79,0.6,0.4,own
+high waist,attribute,1142,0.0,1.0,own
+normal waist,attribute,2486,0.0,1.0,own
+low waist,attribute,365,0.0,1.0,own
+basque (wasitline),attribute,17,0.0,1.0,overall (<20 validation examples)
+no waistline,attribute,1843,0.0,1.0,own
+above-the-hip (length),attribute,1693,0.0,1.0,own
+hip (length),attribute,1035,0.0,1.0,own
+micro (length),attribute,315,0.5,0.5,own
+mini (length),attribute,936,0.0,1.0,own
+above-the-knee (length),attribute,413,0.1,0.9,own
+knee (length),attribute,268,0.2,0.8,own
+below the knee (length),attribute,175,0.2,0.8,own
+midi,attribute,235,0.3,0.7,own
+maxi (length),attribute,946,0.0,1.0,own
+floor (length),attribute,548,0.4,0.6,own
+sleeveless,attribute,22,0.0,1.0,own
+short (length),attribute,693,0.0,1.0,own
+elbow-length,attribute,200,0.4,0.6,own
+three quarter (length),attribute,359,0.0,1.0,own
+wrist-length,attribute,2019,0.0,1.0,own
+asymmetric (collar),attribute,8,0.0,1.0,overall (<20 validation examples)
+regular (collar),attribute,178,0.1,0.9,own
+shirt (collar),attribute,816,0.0,1.0,own
+polo (collar),attribute,19,0.0,1.0,overall (<20 validation examples)
+chelsea (collar),attribute,6,0.0,1.0,overall (<20 validation examples)
+banded (collar),attribute,92,0.5,0.5,own
+mandarin (collar),attribute,19,0.0,1.0,overall (<20 validation examples)
+peter pan (collar),attribute,24,0.0,1.0,own
+bow (collar),attribute,11,0.0,1.0,overall (<20 validation examples)
+stand-away (collar),attribute,54,0.7,0.3,own
+jabot (collar),attribute,1,0.0,1.0,overall (<20 validation examples)
+sailor (collar),attribute,4,0.0,1.0,overall (<20 validation examples)
+oversized (collar),attribute,31,0.0,1.0,own
+notched (lapel),attribute,560,0.1,0.9,own
+peak (lapel),attribute,126,0.3,0.7,own
+shawl (lapel),attribute,148,0.0,1.0,own
+napoleon (lapel),attribute,140,0.5,0.5,own
+oversized (lapel),attribute,78,0.0,1.0,own
+collarless,attribute,109,0.2,0.8,own
+asymmetric (neckline),attribute,91,0.2,0.8,own
+crew (neck),attribute,88,0.5,0.5,own
+round (neck),attribute,817,0.0,1.0,own
+v-neck,attribute,402,0.4,0.6,own
+surplice (neck),attribute,50,0.2,0.8,own
+oval (neck),attribute,371,0.3,0.7,own
+u-neck,attribute,120,0.2,0.8,own
+sweetheart (neckline),attribute,173,0.1,0.9,own
+queen anne (neck),attribute,35,0.1,0.9,own
+boat (neck),attribute,193,0.3,0.7,own
+scoop (neck),attribute,302,0.0,1.0,own
+square (neckline),attribute,91,0.1,0.9,own
+plunging (neckline),attribute,115,0.4,0.6,own
+keyhole (neck),attribute,22,0.0,1.0,own
+halter (neck),attribute,57,0.4,0.6,own
+crossover (neck),attribute,15,0.0,1.0,overall (<20 validation examples)
+choker (neck),attribute,10,0.0,1.0,overall (<20 validation examples)
+high (neck),attribute,81,0.1,0.9,own
+turtle (neck),attribute,77,0.3,0.7,own
+cowl (neck),attribute,24,0.2,0.8,own
+straight across (neck),attribute,283,0.4,0.6,own
+illusion (neck),attribute,19,0.0,1.0,overall (<20 validation examples)
+off-the-shoulder,attribute,60,0.4,0.6,own
+one shoulder,attribute,77,0.3,0.7,own
+set-in sleeve,attribute,2337,0.0,1.0,own
+dropped-shoulder sleeve,attribute,182,0.3,0.7,own
+raglan (sleeve),attribute,102,0.8,0.2,own
+cap (sleeve),attribute,161,0.6,0.4,own
+tulip (sleeve),attribute,10,0.0,1.0,overall (<20 validation examples)
+puff (sleeve),attribute,42,0.4,0.6,own
+bell (sleeve),attribute,20,0.0,1.0,own
+circular flounce (sleeve),attribute,28,0.0,1.0,own
+poet (sleeve),attribute,18,0.0,1.0,overall (<20 validation examples)
+"dolman (sleeve), batwing (sleeve)",attribute,58,0.1,0.9,own
+bishop (sleeve),attribute,37,0.0,1.0,own
+leg of mutton (sleeve),attribute,20,0.0,1.0,own
+kimono (sleeve),attribute,48,0.2,0.8,own
+cargo (pocket),attribute,17,0.0,1.0,overall (<20 validation examples)
+patch (pocket),attribute,481,0.0,1.0,own
+welt (pocket),attribute,553,0.3,0.7,own
+kangaroo (pocket),attribute,39,0.7,0.3,own
+seam (pocket),attribute,56,0.0,1.0,own
+slash (pocket),attribute,496,0.2,0.8,own
+curved (pocket),attribute,602,0.0,1.0,own
+flap (pocket),attribute,455,0.0,1.0,own
+single breasted,attribute,1249,0.0,1.0,own
+double breasted,attribute,78,0.1,0.9,own
+lace up,attribute,25,0.0,1.0,own
+wrapping,attribute,82,0.0,1.0,own
+zip-up,attribute,1745,0.0,1.0,own
+fly (opening),attribute,915,0.0,1.0,own
+chained (opening),attribute,2,0.0,1.0,overall (<20 validation examples)
+buckled (opening),attribute,11,0.0,1.0,overall (<20 validation examples)
+toggled (opening),attribute,7,0.0,1.0,overall (<20 validation examples)
+no opening,attribute,409,0.4,0.6,own
+plastic,attribute,317,0.1,0.9,own
+rubber,attribute,20,0.3,0.7,own
+metal,attribute,135,0.2,0.8,own
+feather,attribute,5,0.0,1.0,overall (<20 validation examples)
+gem,attribute,71,0.5,0.5,own
+bone,attribute,1,0.0,1.0,overall (<20 validation examples)
+ivory,attribute,0,0.0,1.0,overall (<20 validation examples)
+fur,attribute,74,0.6,0.4,own
+suede,attribute,7,0.0,1.0,overall (<20 validation examples)
+shearling,attribute,8,0.0,1.0,overall (<20 validation examples)
+crocodile,attribute,5,0.0,1.0,overall (<20 validation examples)
+snakeskin,attribute,1,0.0,1.0,overall (<20 validation examples)
+wood,attribute,1,0.0,1.0,overall (<20 validation examples)
+no non-textile material,attribute,6570,0.0,1.0,own
+burnout,attribute,51,0.0,1.0,own
+distressed,attribute,76,0.5,0.5,own
+washed,attribute,396,0.0,1.0,own
+embossed,attribute,7,0.0,1.0,overall (<20 validation examples)
+frayed,attribute,48,0.0,1.0,own
+printed,attribute,735,0.0,1.0,own
+ruched,attribute,118,0.4,0.6,own
+quilted,attribute,24,0.2,0.8,own
+pleat,attribute,214,0.2,0.8,own
+gathering,attribute,501,0.0,1.0,own
+smocking,attribute,20,0.0,1.0,own
+tiered,attribute,50,0.0,1.0,own
+cutout,attribute,79,0.2,0.8,own
+slit,attribute,104,0.1,0.9,own
+perforated,attribute,21,0.0,1.0,own
+lining,attribute,1085,0.0,1.0,own
+applique(a),attribute,186,0.0,1.0,own
+bead(a),attribute,187,0.5,0.5,own
+rivet(a),attribute,83,0.4,0.6,own
+sequin(a),attribute,53,0.0,1.0,own
+no special manufacturing technique,attribute,3838,0.0,1.0,own
+plain (pattern),attribute,5859,0.0,1.0,own
+abstract,attribute,140,1.0,0.0,own
+cartoon,attribute,85,0.0,1.0,own
+"letters, numbers",attribute,143,0.2,0.8,own
+camouflage,attribute,16,0.0,1.0,overall (<20 validation examples)
+check,attribute,237,0.1,0.9,own
+dot,attribute,104,0.4,0.6,own
+fair isle,attribute,32,0.2,0.8,own
+floral,attribute,364,0.0,1.0,own
+geometric,attribute,134,0.0,1.0,own
+paisley,attribute,31,0.0,1.0,own
+stripe,attribute,307,0.1,0.9,own
+houndstooth (pattern),attribute,13,0.0,1.0,overall (<20 validation examples)
+herringbone (pattern),attribute,4,0.0,1.0,overall (<20 validation examples)
+chevron,attribute,16,0.0,1.0,overall (<20 validation examples)
+argyle,attribute,6,0.0,1.0,overall (<20 validation examples)
+leopard,attribute,15,0.0,1.0,overall (<20 validation examples)
+snakeskin (pattern),attribute,11,0.0,1.0,overall (<20 validation examples)
+cheetah,attribute,11,0.0,1.0,overall (<20 validation examples)
+peacock,attribute,4,0.0,1.0,overall (<20 validation examples)
+zebra,attribute,4,0.0,1.0,overall (<20 validation examples)
+giraffe,attribute,7,0.0,1.0,overall (<20 validation examples)
+toile de jouy,attribute,32,0.9,0.1,own
+plant,attribute,32,0.3,0.7,own

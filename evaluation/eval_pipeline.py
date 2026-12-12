@@ -1,4 +1,6 @@
 import argparse
+import sys
+sys.path.insert(0, ".")
 from collections import Counter
 
 import numpy as np
@@ -91,11 +93,7 @@ def evaluate_pipeline(threshold=THRESHOLD, cpu=False):
     print(f"Checkpoint: {CHECKPOINT}; detector: {YOLO_WEIGHTS}; attribute cutoff: {threshold:g}")
     print(f"Evaluated {len(truths_per_file)} images")
     print(f"Test garments the pipeline can detect: {len(true_cat)}; garments it predicted: {predicted_total}")
-    print(f"Category recall by photo: {category_hits_per_photo / len(true_cat):.4f} "
-          f"({category_hits_per_photo}/{len(true_cat)}; exact labels, one use per prediction)")
-    print(f"Detection: recall {len(found) / len(true_cat):.4f}, precision {len(found) / max(1, predicted_total):.4f} (IoU >= {IOU_MATCH})")
-    print(f"Categories: macro-F1 on found garments {cat_macro(found):.4f}, end to end {cat_macro(every):.4f}, "
-          f"accuracy on found garments {np.mean([true_cat[i] == pipe_cat[i] for i in found]):.4f}")
+    print(f"Categories: macro-F1 on found garments {cat_macro(found):.4f}, end to end {cat_macro(every):.4f}")
     print(f"Attributes: macro-F1 on found garments {att_macro(found):.4f}, end to end {att_macro(every):.4f}")
 
 if __name__ == "__main__":

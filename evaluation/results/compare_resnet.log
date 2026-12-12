@@ -1,0 +1,15 @@
+Running VGG11 on test and validation...
+Running ResNet-50 on test and validation...
+Overall VGG11 weight: garment types 0.1, attributes 0.0 (ResNet-50 gets 1 - w)
+
+4547 test garments from 1158 images
+Model                                          Cutoff  Type macro-F1  Attr macro-F1
+Baseline                                            -         0.0184         0.0085
+VGG11                                            0.10         0.6179         0.1817
+ResNet-50                                        0.10         0.7406         0.2400
+VGG11 + ResNet-50 (average)                      0.10         0.7287         0.2279
+VGG11 + ResNet-50 (one weight)                   0.10         0.7448         0.2400
+VGG11 + ResNet-50 (per-label weights)            0.10         0.7583         0.2395
+ResNet-50 vs VGG11 on garment types: better on 23, worse on 4, same on 0
+ResNet-50 vs VGG11 on attributes: better on 147, worse on 24, same on 97
+Saved compare_resnet.csv, compare_resnet_per_label.csv and compare_resnet_weights.csv to evaluation/results/
