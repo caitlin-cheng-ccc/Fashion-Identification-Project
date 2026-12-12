@@ -1,0 +1,111 @@
+{
+  "seed": 44,
+  "distractors_per_task": 9,
+  "catalog_size": 1973,
+  "fill_in_the_blank": {
+    "tasks": 1276,
+    "eligible_catalog_items": 1730,
+    "metrics": {
+      "random": {
+        "coverage_at_3": 0.776878612716763,
+        "repeated_ordered_top_3_fraction": 0.0,
+        "top1": 0.09796238244514106,
+        "mrr": 0.29069264069264017
+      },
+      "handcrafted": {
+        "coverage_at_3": 0.4549132947976879,
+        "repeated_ordered_top_3_fraction": 0.008620689655172414,
+        "top1": 0.09561128526645768,
+        "mrr": 0.28731340498581875
+      },
+      "handcrafted_no_confidence": {
+        "coverage_at_3": 0.7774566473988439,
+        "repeated_ordered_top_3_fraction": 0.0,
+        "top1": 0.10031347962382445,
+        "mrr": 0.2902958152958149
+      },
+      "type": {
+        "coverage_at_3": 0.4774566473988439,
+        "repeated_ordered_top_3_fraction": 0.007836990595611285,
+        "top1": 0.10109717868338558,
+        "mrr": 0.29057601880877776
+      },
+      "type-color": {
+        "coverage_at_3": 0.5630057803468208,
+        "repeated_ordered_top_3_fraction": 0.004702194357366771,
+        "top1": 0.10658307210031348,
+        "mrr": 0.29585790167686704
+      },
+      "polyvore_pretrained": {
+        "coverage_at_3": 0.7722543352601156,
+        "repeated_ordered_top_3_fraction": 0.0007836990595611285,
+        "top1": 0.438871473354232,
+        "mrr": 0.6051220331392745
+      }
+    },
+    "overlap_at_3": {
+      "random vs handcrafted": 0.2949320794148368,
+      "random vs handcrafted_no_confidence": 0.9749216300940435,
+      "random vs type": 0.29728317659351994,
+      "random vs type-color": 0.29728317659352016,
+      "random vs polyvore_pretrained": 0.3051201671891318,
+      "handcrafted vs handcrafted_no_confidence": 0.30851619644722944,
+      "handcrafted vs type": 0.8435214211076277,
+      "handcrafted vs type-color": 0.6799895506792064,
+      "handcrafted vs polyvore_pretrained": 0.2753396029258082,
+      "handcrafted_no_confidence vs type": 0.30642633228839944,
+      "handcrafted_no_confidence vs type-color": 0.30956112852664425,
+      "handcrafted_no_confidence vs polyvore_pretrained": 0.30172413793103353,
+      "type vs type-color": 0.6240856844305125,
+      "type vs polyvore_pretrained": 0.27298850574712535,
+      "type-color vs polyvore_pretrained": 0.33019853709508723
+    }
+  },
+  "full_catalog": {
+    "tasks": 100,
+    "eligible_catalog_items": 1973,
+    "metrics": {
+      "random": {
+        "coverage_at_3": 0.13634059807399898,
+        "repeated_ordered_top_3_fraction": 0.0
+      },
+      "handcrafted": {
+        "coverage_at_3": 0.015712113532691332,
+        "repeated_ordered_top_3_fraction": 0.86
+      },
+      "handcrafted_no_confidence": {
+        "coverage_at_3": 0.13482007095793208,
+        "repeated_ordered_top_3_fraction": 0.0
+      },
+      "type": {
+        "coverage_at_3": 0.015205271160669031,
+        "repeated_ordered_top_3_fraction": 0.88
+      },
+      "type-color": {
+        "coverage_at_3": 0.021287379624936646,
+        "repeated_ordered_top_3_fraction": 0.82
+      },
+      "polyvore_pretrained": {
+        "coverage_at_3": 0.12721743537759755,
+        "repeated_ordered_top_3_fraction": 0.0
+      }
+    },
+    "overlap_at_3": {
+      "random vs handcrafted": 0.003333333333333333,
+      "random vs handcrafted_no_confidence": 0.9266666666666665,
+      "random vs type": 0.003333333333333333,
+      "random vs type-color": 0.003333333333333333,
+      "random vs polyvore_pretrained": 0.01,
+      "handcrafted vs handcrafted_no_confidence": 0.04333333333333333,
+      "handcrafted vs type": 0.7666666666666667,
+      "handcrafted vs type-color": 0.5599999999999998,
+      "handcrafted vs polyvore_pretrained": 0.0,
+      "handcrafted_no_confidence vs type": 0.03,
+      "handcrafted_no_confidence vs type-color": 0.04333333333333333,
+      "handcrafted_no_confidence vs polyvore_pretrained": 0.01,
+      "type vs type-color": 0.4066666666666665,
+      "type vs polyvore_pretrained": 0.0,
+      "type-color vs polyvore_pretrained": 0.0
+    }
+  }
+}

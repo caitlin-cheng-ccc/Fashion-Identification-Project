@@ -263,14 +263,14 @@ def find_inner_top(garments, image, detector, device):
                 found.append(d)
     return found
 
-def main_person_box(image, device):
+def main_person_box(image, device, detector=None):
     from ultralytics import YOLO
-    people = YOLO("yolov8n.pt").predict(image, classes=[0], device=str(device), verbose=False)[0]
+    people = (detector if detector is not None else YOLO("yolov8n.pt")).predict(image, classes=[0], device=str(device), verbose=False)[0]
     if len(people.boxes) == 0:
         return None
     return max(people.boxes, key=lambda box: (box.xyxy[0][2] - box.xyxy[0][0]) * (box.xyxy[0][3] - box.xyxy[0][1]))
 
-def garment_regions(image, weights, device, *, detector=None):
+def garment_regions(image, weights, device, *, detector=None, person_detector=None):
     if weights is None:
         return [{"bbox": (0, 0, image.width, image.height), "label": None,
                  "confidence": 1.0, "outline": []}]
@@ -297,7 +297,7 @@ def garment_regions(image, weights, device, *, detector=None):
     for d in detections:
         print(d["label"], round(d["confidence"], 2), d["bbox"], file=sys.stderr)
         
-    person = main_person_box(image, device)
+    person = main_person_box(image, device, person_detector)
     if person is not None:
         person_bbox = person.xyxy[0].tolist()
         detections = [d for d in detections if overlap(d["bbox"], person_bbox) >= 0.5]
@@ -343,7 +343,7 @@ class GarmentPredictor:
         self.detector = None
         self.detector_weights = None
 
-    def predict(self, image_path, *, yolo_weights=None, threshold=0.5):
+    def predict(self, image_path, *, yolo_weights=None, threshold=0.5, person_detector=None):
         with Image.open(image_path) as source:
             image = source.convert("RGB")
         predictions = []
@@ -353,7 +353,9 @@ class GarmentPredictor:
 
                 self.detector = YOLO(yolo_weights)
                 self.detector_weights = yolo_weights
-            regions = list(garment_regions(image, yolo_weights, self.device, detector=self.detector))
+            regions = list(garment_regions(
+                image, yolo_weights, self.device, detector=self.detector, person_detector=person_detector
+            ))
         for region in regions:
             bbox = region["bbox"]
             allowed_categories = YOLO_TO_GARMENT.get(region["label"])

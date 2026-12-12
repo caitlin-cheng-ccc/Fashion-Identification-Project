@@ -182,11 +182,14 @@ class VGGClassifier(nn.Module):
                 nn.init.normal_(m.weight, 0, 0.01)
                 nn.init.constant_(m.bias, 0)
     
-    def forward(self, x):
+    def embed(self, x):
         x = self.features(x)
         x = self.pool(x)
         x = torch.flatten(x, 1)
-        x = self.shared(x)
+        return self.shared(x)
+
+    def forward(self, x):
+        x = self.embed(x)
         category_logits = self.category_head(x)
         attribute_logits = self.attribute_head(x)
         return category_logits, attribute_logits

@@ -1,0 +1,1202 @@
+[
+  {
+    "crop": "01_top.png",
+    "query": {
+      "annotation_id": 8552,
+      "image_id": 12776,
+      "source_image": "data/validate/images/test/9ad95d2490271aec9728b86fee44ccfc.jpg",
+      "bbox": [
+        184,
+        205,
+        452,
+        507
+      ],
+      "color": "brown",
+      "role": "top",
+      "category": "top, t-shirt, sweatshirt",
+      "category_score": 0.0877089872956276,
+      "unrestricted_category": "jacket",
+      "attributes": [
+        "wrist-length",
+        "set-in sleeve"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1411,
+        "image_id": 16711,
+        "source_image": "data/validate/images/test/fd860a8100f35a28da87cec4c565ecdd.jpg",
+        "bbox": [
+          261,
+          693,
+          657,
+          1023
+        ],
+        "color": "navy",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "jeans",
+          "regular (fit)",
+          "low waist",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "washed",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 4941,
+        "image_id": 20458,
+        "source_image": "data/validate/images/test/08680e1257c83a5a603ae3ef67ef3dde.jpg",
+        "bbox": [
+          303,
+          532,
+          471,
+          887
+        ],
+        "color": "red",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "maxi (length)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 6589,
+        "image_id": 9136,
+        "source_image": "data/validate/images/test/3f18271f3f7d101e2f9a27b0b12b034b.jpg",
+        "bbox": [
+          167,
+          459,
+          390,
+          917
+        ],
+        "color": "dark gray",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "regular (fit)",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "02_top.png",
+    "query": {
+      "annotation_id": 1645,
+      "image_id": 16953,
+      "source_image": "data/validate/images/test/13bd73c2068bc2705f3a0b65e425b965.jpg",
+      "bbox": [
+        220,
+        243,
+        520,
+        721
+      ],
+      "color": "light gray",
+      "role": "top",
+      "category": "top, t-shirt, sweatshirt",
+      "category_score": 0.6154062151908875,
+      "unrestricted_category": "top, t-shirt, sweatshirt",
+      "attributes": [
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1411,
+        "image_id": 16711,
+        "source_image": "data/validate/images/test/fd860a8100f35a28da87cec4c565ecdd.jpg",
+        "bbox": [
+          261,
+          693,
+          657,
+          1023
+        ],
+        "color": "navy",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "jeans",
+          "regular (fit)",
+          "low waist",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "washed",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 4941,
+        "image_id": 20458,
+        "source_image": "data/validate/images/test/08680e1257c83a5a603ae3ef67ef3dde.jpg",
+        "bbox": [
+          303,
+          532,
+          471,
+          887
+        ],
+        "color": "red",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "maxi (length)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 6589,
+        "image_id": 9136,
+        "source_image": "data/validate/images/test/3f18271f3f7d101e2f9a27b0b12b034b.jpg",
+        "bbox": [
+          167,
+          459,
+          390,
+          917
+        ],
+        "color": "dark gray",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "regular (fit)",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "03_bottom.png",
+    "query": {
+      "annotation_id": 331,
+      "image_id": 15461,
+      "source_image": "data/validate/images/test/c49c54015b966bc7220c18569088e5ea.jpg",
+      "bbox": [
+        141,
+        490,
+        519,
+        802
+      ],
+      "color": "dark gray",
+      "role": "bottom",
+      "category": "pants",
+      "category_score": 0.5504621863365173,
+      "unrestricted_category": "pants",
+      "attributes": [
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 6843,
+        "image_id": 10775,
+        "source_image": "data/validate/images/test/941fb0eae1c264c3b18aa7161929a4d8.jpg",
+        "bbox": [
+          687,
+          308,
+          916,
+          570
+        ],
+        "color": "white",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999481439590454,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "letters, numbers"
+        ]
+      },
+      {
+        "annotation_id": 7153,
+        "image_id": 11095,
+        "source_image": "data/validate/images/test/28d0923aec82214d368745bd681ff6d5.jpg",
+        "bbox": [
+          223,
+          207,
+          466,
+          524
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999103546142578,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "tight (fit)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7618,
+        "image_id": 11614,
+        "source_image": "data/validate/images/test/dbbc57a65ecd459890dfd87b72288f70.jpg",
+        "bbox": [
+          203,
+          186,
+          446,
+          424
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9998823404312134,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "plain (pattern)",
+          "letters, numbers"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "04_bottom.png",
+    "query": {
+      "annotation_id": 6132,
+      "image_id": 9873,
+      "source_image": "data/validate/images/test/00a1940434d687a785be0acf2b0fbff3.jpg",
+      "bbox": [
+        239,
+        417,
+        428,
+        730
+      ],
+      "color": "beige",
+      "role": "bottom",
+      "category": "pants",
+      "category_score": 0.8149614930152893,
+      "unrestricted_category": "pants",
+      "attributes": [
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 6843,
+        "image_id": 10775,
+        "source_image": "data/validate/images/test/941fb0eae1c264c3b18aa7161929a4d8.jpg",
+        "bbox": [
+          687,
+          308,
+          916,
+          570
+        ],
+        "color": "white",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999481439590454,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "letters, numbers"
+        ]
+      },
+      {
+        "annotation_id": 7153,
+        "image_id": 11095,
+        "source_image": "data/validate/images/test/28d0923aec82214d368745bd681ff6d5.jpg",
+        "bbox": [
+          223,
+          207,
+          466,
+          524
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999103546142578,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "tight (fit)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7618,
+        "image_id": 11614,
+        "source_image": "data/validate/images/test/dbbc57a65ecd459890dfd87b72288f70.jpg",
+        "bbox": [
+          203,
+          186,
+          446,
+          424
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9998823404312134,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "plain (pattern)",
+          "letters, numbers"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "05_dress.png",
+    "query": {
+      "annotation_id": 3234,
+      "image_id": 18701,
+      "source_image": "data/validate/images/test/f4d657db6102c49c49b84840ab166ac0.jpg",
+      "bbox": [
+        214,
+        271,
+        419,
+        889
+      ],
+      "color": "light gray",
+      "role": "dress",
+      "category": "dress",
+      "category_score": 0.934227466583252,
+      "unrestricted_category": "dress",
+      "attributes": [
+        "high waist",
+        "zip-up"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1516,
+        "image_id": 16857,
+        "source_image": "data/validate/images/test/68aefbd5faf3d79453eee3593e815d32.jpg",
+        "bbox": [
+          186,
+          208,
+          449,
+          538
+        ],
+        "color": "dark red",
+        "role": "outerwear",
+        "category": "jacket",
+        "category_score": 0.9994563460350037,
+        "unrestricted_category": "jacket",
+        "attributes": [
+          "biker (jacket)",
+          "above-the-hip (length)",
+          "wrist-length",
+          "set-in sleeve",
+          "zip-up",
+          "lining",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 2123,
+        "image_id": 17594,
+        "source_image": "data/validate/images/test/5cba4260eab80d368b662a6348ab47ad.jpg",
+        "bbox": [
+          204,
+          208,
+          436,
+          524
+        ],
+        "color": "dark gray",
+        "role": "outerwear",
+        "category": "jacket",
+        "category_score": 0.9985448122024536,
+        "unrestricted_category": "jacket",
+        "attributes": [
+          "biker (jacket)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "wrist-length",
+          "set-in sleeve",
+          "zip-up",
+          "lining",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7405,
+        "image_id": 11351,
+        "source_image": "data/validate/images/test/15b3536fd4cd5f7c40b1ef1a611402e5.jpg",
+        "bbox": [
+          113,
+          162,
+          635,
+          941
+        ],
+        "color": "black",
+        "role": "outerwear",
+        "category": "coat",
+        "category_score": 0.9967536330223083,
+        "unrestricted_category": "coat",
+        "attributes": [
+          "wrist-length",
+          "set-in sleeve",
+          "single breasted",
+          "lining",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "06_dress.png",
+    "query": {
+      "annotation_id": 2978,
+      "image_id": 17108,
+      "source_image": "data/validate/images/test/63428001d1dead4d5afcbabfc9777c67.jpg",
+      "bbox": [
+        156,
+        243,
+        483,
+        780
+      ],
+      "color": "white",
+      "role": "dress",
+      "category": "dress",
+      "category_score": 0.999994158744812,
+      "unrestricted_category": "dress",
+      "attributes": [
+        "gown",
+        "high waist",
+        "floor (length)",
+        "zip-up",
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1516,
+        "image_id": 16857,
+        "source_image": "data/validate/images/test/68aefbd5faf3d79453eee3593e815d32.jpg",
+        "bbox": [
+          186,
+          208,
+          449,
+          538
+        ],
+        "color": "dark red",
+        "role": "outerwear",
+        "category": "jacket",
+        "category_score": 0.9994563460350037,
+        "unrestricted_category": "jacket",
+        "attributes": [
+          "biker (jacket)",
+          "above-the-hip (length)",
+          "wrist-length",
+          "set-in sleeve",
+          "zip-up",
+          "lining",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 2123,
+        "image_id": 17594,
+        "source_image": "data/validate/images/test/5cba4260eab80d368b662a6348ab47ad.jpg",
+        "bbox": [
+          204,
+          208,
+          436,
+          524
+        ],
+        "color": "dark gray",
+        "role": "outerwear",
+        "category": "jacket",
+        "category_score": 0.9985448122024536,
+        "unrestricted_category": "jacket",
+        "attributes": [
+          "biker (jacket)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "wrist-length",
+          "set-in sleeve",
+          "zip-up",
+          "lining",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7405,
+        "image_id": 11351,
+        "source_image": "data/validate/images/test/15b3536fd4cd5f7c40b1ef1a611402e5.jpg",
+        "bbox": [
+          113,
+          162,
+          635,
+          941
+        ],
+        "color": "black",
+        "role": "outerwear",
+        "category": "coat",
+        "category_score": 0.9967536330223083,
+        "unrestricted_category": "coat",
+        "attributes": [
+          "wrist-length",
+          "set-in sleeve",
+          "single breasted",
+          "lining",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "07_outerwear.png",
+    "query": {
+      "annotation_id": 1942,
+      "image_id": 17356,
+      "source_image": "data/validate/images/test/b5afca4e7afe32cd8d4e7ba62da456bd.jpg",
+      "bbox": [
+        227,
+        268,
+        597,
+        931
+      ],
+      "color": "gray",
+      "role": "outerwear",
+      "category": "coat",
+      "category_score": 0.08255612850189209,
+      "unrestricted_category": "dress",
+      "attributes": [
+        "short (length)",
+        "set-in sleeve",
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 4874,
+        "image_id": 20331,
+        "source_image": "data/validate/images/test/201a00e2624e8befe10480933714e626.jpg",
+        "bbox": [
+          196,
+          275,
+          546,
+          981
+        ],
+        "color": "beige",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 1.0,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "normal waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7384,
+        "image_id": 11336,
+        "source_image": "data/validate/images/test/66944533f2aa560438fb0b83b33aa106.jpg",
+        "bbox": [
+          177,
+          416,
+          690,
+          982
+        ],
+        "color": "light gray",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 1.0,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "fit and flare",
+          "high waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 5399,
+        "image_id": 9087,
+        "source_image": "data/validate/images/test/474e72f6ba85af2fd401bcf4aebb7475.jpg",
+        "bbox": [
+          221,
+          193,
+          498,
+          963
+        ],
+        "color": "light gray",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 0.9999998807907104,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "high waist",
+          "normal waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "08_outerwear.png",
+    "query": {
+      "annotation_id": 1376,
+      "image_id": 16673,
+      "source_image": "data/validate/images/test/3c77bfcabe3495c954793a8f4696be5f.jpg",
+      "bbox": [
+        143,
+        180,
+        342,
+        496
+      ],
+      "color": "black",
+      "role": "outerwear",
+      "category": "jacket",
+      "category_score": 0.20764687657356262,
+      "unrestricted_category": "jacket",
+      "attributes": [
+        "wrist-length",
+        "set-in sleeve",
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 4874,
+        "image_id": 20331,
+        "source_image": "data/validate/images/test/201a00e2624e8befe10480933714e626.jpg",
+        "bbox": [
+          196,
+          275,
+          546,
+          981
+        ],
+        "color": "beige",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 1.0,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "normal waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7384,
+        "image_id": 11336,
+        "source_image": "data/validate/images/test/66944533f2aa560438fb0b83b33aa106.jpg",
+        "bbox": [
+          177,
+          416,
+          690,
+          982
+        ],
+        "color": "light gray",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 1.0,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "fit and flare",
+          "high waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 5399,
+        "image_id": 9087,
+        "source_image": "data/validate/images/test/474e72f6ba85af2fd401bcf4aebb7475.jpg",
+        "bbox": [
+          221,
+          193,
+          498,
+          963
+        ],
+        "color": "light gray",
+        "role": "dress",
+        "category": "dress",
+        "category_score": 0.9999998807907104,
+        "unrestricted_category": "dress",
+        "attributes": [
+          "gown",
+          "high waist",
+          "normal waist",
+          "floor (length)",
+          "zip-up",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "09_top.png",
+    "query": {
+      "annotation_id": 8279,
+      "image_id": 12423,
+      "source_image": "data/validate/images/test/a07d21ff7436ded273fe71af64d05baf.jpg",
+      "bbox": [
+        184,
+        185,
+        468,
+        540
+      ],
+      "color": "dark gray",
+      "role": "top",
+      "category": "top, t-shirt, sweatshirt",
+      "category_score": 0.7320132255554199,
+      "unrestricted_category": "top, t-shirt, sweatshirt",
+      "attributes": [
+        "regular (fit)",
+        "above-the-hip (length)",
+        "wrist-length",
+        "set-in sleeve",
+        "printed"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1411,
+        "image_id": 16711,
+        "source_image": "data/validate/images/test/fd860a8100f35a28da87cec4c565ecdd.jpg",
+        "bbox": [
+          261,
+          693,
+          657,
+          1023
+        ],
+        "color": "navy",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "jeans",
+          "regular (fit)",
+          "low waist",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "washed",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 4941,
+        "image_id": 20458,
+        "source_image": "data/validate/images/test/08680e1257c83a5a603ae3ef67ef3dde.jpg",
+        "bbox": [
+          303,
+          532,
+          471,
+          887
+        ],
+        "color": "red",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "maxi (length)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 6589,
+        "image_id": 9136,
+        "source_image": "data/validate/images/test/3f18271f3f7d101e2f9a27b0b12b034b.jpg",
+        "bbox": [
+          167,
+          459,
+          390,
+          917
+        ],
+        "color": "dark gray",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "regular (fit)",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "10_top.png",
+    "query": {
+      "annotation_id": 671,
+      "image_id": 15840,
+      "source_image": "data/validate/images/test/eb920929bad2610918b0ca9e8236d058.jpg",
+      "bbox": [
+        196,
+        225,
+        452,
+        539
+      ],
+      "color": "beige",
+      "role": "top",
+      "category": "top, t-shirt, sweatshirt",
+      "category_score": 0.6321496367454529,
+      "unrestricted_category": "top, t-shirt, sweatshirt",
+      "attributes": [
+        "above-the-hip (length)",
+        "wrist-length",
+        "set-in sleeve"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 1411,
+        "image_id": 16711,
+        "source_image": "data/validate/images/test/fd860a8100f35a28da87cec4c565ecdd.jpg",
+        "bbox": [
+          261,
+          693,
+          657,
+          1023
+        ],
+        "color": "navy",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "jeans",
+          "regular (fit)",
+          "low waist",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "washed",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 4941,
+        "image_id": 20458,
+        "source_image": "data/validate/images/test/08680e1257c83a5a603ae3ef67ef3dde.jpg",
+        "bbox": [
+          303,
+          532,
+          471,
+          887
+        ],
+        "color": "red",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "maxi (length)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 6589,
+        "image_id": 9136,
+        "source_image": "data/validate/images/test/3f18271f3f7d101e2f9a27b0b12b034b.jpg",
+        "bbox": [
+          167,
+          459,
+          390,
+          917
+        ],
+        "color": "dark gray",
+        "role": "bottom",
+        "category": "pants",
+        "category_score": 1.0,
+        "unrestricted_category": "pants",
+        "attributes": [
+          "regular (fit)",
+          "maxi (length)",
+          "curved (pocket)",
+          "fly (opening)",
+          "plain (pattern)"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "11_bottom.png",
+    "query": {
+      "annotation_id": 2281,
+      "image_id": 17759,
+      "source_image": "data/validate/images/test/6612b7476f511c5cd1eb1086f2b7ba39.jpg",
+      "bbox": [
+        183,
+        679,
+        442,
+        992
+      ],
+      "color": "dark gray",
+      "role": "bottom",
+      "category": "shorts",
+      "category_score": 0.8482441902160645,
+      "unrestricted_category": "shorts",
+      "attributes": [
+        "fly (opening)",
+        "washed",
+        "plain (pattern)"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 6843,
+        "image_id": 10775,
+        "source_image": "data/validate/images/test/941fb0eae1c264c3b18aa7161929a4d8.jpg",
+        "bbox": [
+          687,
+          308,
+          916,
+          570
+        ],
+        "color": "white",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999481439590454,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "letters, numbers"
+        ]
+      },
+      {
+        "annotation_id": 7153,
+        "image_id": 11095,
+        "source_image": "data/validate/images/test/28d0923aec82214d368745bd681ff6d5.jpg",
+        "bbox": [
+          223,
+          207,
+          466,
+          524
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999103546142578,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "tight (fit)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7618,
+        "image_id": 11614,
+        "source_image": "data/validate/images/test/dbbc57a65ecd459890dfd87b72288f70.jpg",
+        "bbox": [
+          203,
+          186,
+          446,
+          424
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9998823404312134,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "plain (pattern)",
+          "letters, numbers"
+        ]
+      }
+    ]
+  },
+  {
+    "crop": "12_bottom.png",
+    "query": {
+      "annotation_id": 8913,
+      "image_id": 13283,
+      "source_image": "data/validate/images/test/52a6dcf5c19a6f0f6033ebc8dd9f3078.jpg",
+      "bbox": [
+        200,
+        672,
+        495,
+        946
+      ],
+      "color": "dark gray",
+      "role": "bottom",
+      "category": "skirt",
+      "category_score": 0.9970530271530151,
+      "unrestricted_category": "skirt",
+      "attributes": [
+        "sheath (skirt)",
+        "pencil",
+        "normal waist",
+        "mini (length)",
+        "zip-up"
+      ]
+    },
+    "recommendations": [
+      {
+        "annotation_id": 6843,
+        "image_id": 10775,
+        "source_image": "data/validate/images/test/941fb0eae1c264c3b18aa7161929a4d8.jpg",
+        "bbox": [
+          687,
+          308,
+          916,
+          570
+        ],
+        "color": "white",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999481439590454,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "letters, numbers"
+        ]
+      },
+      {
+        "annotation_id": 7153,
+        "image_id": 11095,
+        "source_image": "data/validate/images/test/28d0923aec82214d368745bd681ff6d5.jpg",
+        "bbox": [
+          223,
+          207,
+          466,
+          524
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9999103546142578,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "tight (fit)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "plain (pattern)"
+        ]
+      },
+      {
+        "annotation_id": 7618,
+        "image_id": 11614,
+        "source_image": "data/validate/images/test/dbbc57a65ecd459890dfd87b72288f70.jpg",
+        "bbox": [
+          203,
+          186,
+          446,
+          424
+        ],
+        "color": "black",
+        "role": "top",
+        "category": "top, t-shirt, sweatshirt",
+        "category_score": 0.9998823404312134,
+        "unrestricted_category": "top, t-shirt, sweatshirt",
+        "attributes": [
+          "classic (t-shirt)",
+          "regular (fit)",
+          "above-the-hip (length)",
+          "short (length)",
+          "round (neck)",
+          "set-in sleeve",
+          "printed",
+          "plain (pattern)",
+          "letters, numbers"
+        ]
+      }
+    ]
+  }
+]

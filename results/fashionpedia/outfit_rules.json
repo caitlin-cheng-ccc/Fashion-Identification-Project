@@ -1,0 +1,1004 @@
+{
+  "min_support": 0.002,
+  "training_images": 45623,
+  "rules": {
+    "type": [
+      {
+        "query": "top, t-shirt, sweatshirt",
+        "candidate": "shorts",
+        "support": 0.0433991627030226,
+        "confidence": 0.12279069767441861,
+        "lift": 2.0415743440233234
+      },
+      {
+        "query": "shorts",
+        "candidate": "top, t-shirt, sweatshirt",
+        "support": 0.0433991627030226,
+        "confidence": 0.7215743440233237,
+        "lift": 2.041574344023324
+      },
+      {
+        "query": "shorts",
+        "candidate": "shirt, blouse",
+        "support": 0.00940315191898823,
+        "confidence": 0.15634110787172012,
+        "lift": 1.1670075858035809
+      },
+      {
+        "query": "shirt, blouse",
+        "candidate": "shorts",
+        "support": 0.00940315191898823,
+        "confidence": 0.07018979057591623,
+        "lift": 1.1670075858035809
+      },
+      {
+        "query": "jacket",
+        "candidate": "shirt, blouse",
+        "support": 0.05652850535913903,
+        "confidence": 0.33316109029841107,
+        "lift": 2.4868796503083126
+      },
+      {
+        "query": "shirt, blouse",
+        "candidate": "jacket",
+        "support": 0.05652850535913903,
+        "confidence": 0.42195680628272253,
+        "lift": 2.486879650308313
+      },
+      {
+        "query": "shirt, blouse",
+        "candidate": "pants",
+        "support": 0.08232689652149135,
+        "confidence": 0.6145287958115182,
+        "lift": 2.271277321071686
+      },
+      {
+        "query": "pants",
+        "candidate": "shirt, blouse",
+        "support": 0.08232689652149135,
+        "confidence": 0.30427738172391444,
+        "lift": 2.2712773210716866
+      },
+      {
+        "query": "coat",
+        "candidate": "pants",
+        "support": 0.027749161607084145,
+        "confidence": 0.41037277147487844,
+        "lift": 1.5167236676116638
+      },
+      {
+        "query": "pants",
+        "candidate": "coat",
+        "support": 0.027749161607084145,
+        "confidence": 0.1025599481529488,
+        "lift": 1.516723667611664
+      },
+      {
+        "query": "jacket",
+        "candidate": "top, t-shirt, sweatshirt",
+        "support": 0.06251232930758609,
+        "confidence": 0.3684278516987469,
+        "lift": 1.0424052017396546
+      },
+      {
+        "query": "top, t-shirt, sweatshirt",
+        "candidate": "jacket",
+        "support": 0.06251232930758609,
+        "confidence": 0.17686821705426356,
+        "lift": 1.0424052017396546
+      },
+      {
+        "query": "jacket",
+        "candidate": "pants",
+        "support": 0.10095785020713237,
+        "confidence": 0.5950135641390001,
+        "lift": 2.1991496951323395
+      },
+      {
+        "query": "pants",
+        "candidate": "jacket",
+        "support": 0.10095785020713237,
+        "confidence": 0.37313674659753726,
+        "lift": 2.19914969513234
+      },
+      {
+        "query": "top, t-shirt, sweatshirt",
+        "candidate": "pants",
+        "support": 0.14565022028362887,
+        "confidence": 0.41209302325581393,
+        "lift": 1.5230816591056382
+      },
+      {
+        "query": "pants",
+        "candidate": "top, t-shirt, sweatshirt",
+        "support": 0.14565022028362887,
+        "confidence": 0.5383182112767336,
+        "lift": 1.5230816591056384
+      },
+      {
+        "query": "sweater",
+        "candidate": "pants",
+        "support": 0.012384104508690793,
+        "confidence": 0.3804713804713805,
+        "lift": 1.4062091535357901
+      },
+      {
+        "query": "pants",
+        "candidate": "sweater",
+        "support": 0.012384104508690793,
+        "confidence": 0.045771224886584576,
+        "lift": 1.4062091535357901
+      },
+      {
+        "query": "coat",
+        "candidate": "sweater",
+        "support": 0.0028056024373671173,
+        "confidence": 0.04149108589951377,
+        "lift": 1.2747123313087656
+      },
+      {
+        "query": "sweater",
+        "candidate": "coat",
+        "support": 0.0028056024373671173,
+        "confidence": 0.0861952861952862,
+        "lift": 1.2747123313087658
+      },
+      {
+        "query": "sweater",
+        "candidate": "skirt",
+        "support": 0.0036385156609604805,
+        "confidence": 0.1117845117845118,
+        "lift": 1.013301168516746
+      },
+      {
+        "query": "skirt",
+        "candidate": "sweater",
+        "support": 0.0036385156609604805,
+        "confidence": 0.032982316709715874,
+        "lift": 1.0133011685167457
+      },
+      {
+        "query": "vest",
+        "candidate": "pants",
+        "support": 0.009205882997610854,
+        "confidence": 0.5857740585774057,
+        "lift": 2.1650007999414274
+      },
+      {
+        "query": "pants",
+        "candidate": "vest",
+        "support": 0.009205882997610854,
+        "confidence": 0.034024627349319506,
+        "lift": 2.165000799941428
+      },
+      {
+        "query": "vest",
+        "candidate": "shirt, blouse",
+        "support": 0.006575630712579181,
+        "confidence": 0.4184100418410041,
+        "lift": 3.1232201143508065
+      },
+      {
+        "query": "shirt, blouse",
+        "candidate": "vest",
+        "support": 0.006575630712579181,
+        "confidence": 0.04908376963350786,
+        "lift": 3.123220114350807
+      },
+      {
+        "query": "jacket",
+        "candidate": "vest",
+        "support": 0.004646779036889289,
+        "confidence": 0.027386642552641782,
+        "lift": 1.7426231425093108
+      },
+      {
+        "query": "vest",
+        "candidate": "jacket",
+        "support": 0.004646779036889289,
+        "confidence": 0.29567642956764295,
+        "lift": 1.7426231425093108
+      },
+      {
+        "query": "top, t-shirt, sweatshirt",
+        "candidate": "cardigan",
+        "support": 0.009600420840365605,
+        "confidence": 0.027162790697674417,
+        "lift": 1.1255658492279745
+      },
+      {
+        "query": "cardigan",
+        "candidate": "top, t-shirt, sweatshirt",
+        "support": 0.009600420840365605,
+        "confidence": 0.3978201634877384,
+        "lift": 1.1255658492279745
+      },
+      {
+        "query": "cardigan",
+        "candidate": "pants",
+        "support": 0.008570238695394866,
+        "confidence": 0.3551316984559491,
+        "lift": 1.312554559191167
+      },
+      {
+        "query": "pants",
+        "candidate": "cardigan",
+        "support": 0.008570238695394866,
+        "confidence": 0.031675307841866486,
+        "lift": 1.312554559191167
+      },
+      {
+        "query": "skirt",
+        "candidate": "cardigan",
+        "support": 0.002980952589702562,
+        "confidence": 0.02702165706338168,
+        "lift": 1.1197175841986033
+      },
+      {
+        "query": "cardigan",
+        "candidate": "skirt",
+        "support": 0.002980952589702562,
+        "confidence": 0.12352406902815623,
+        "lift": 1.1197175841986036
+      },
+      {
+        "query": "top, t-shirt, sweatshirt",
+        "candidate": "skirt",
+        "support": 0.0800692633101725,
+        "confidence": 0.22654263565891472,
+        "lift": 2.0535574541360355
+      },
+      {
+        "query": "skirt",
+        "candidate": "top, t-shirt, sweatshirt",
+        "support": 0.0800692633101725,
+        "confidence": 0.725809656268627,
+        "lift": 2.0535574541360355
+      }
+    ],
+    "type-color": [
+      {
+        "query": "pants | black",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.02641211669552638,
+        "confidence": 0.18578476719087267,
+        "lift": 1.8873432272431938
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "pants | black",
+        "support": 0.02641211669552638,
+        "confidence": 0.2683144065909597,
+        "lift": 1.8873432272431936
+      },
+      {
+        "query": "coat | black",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.0036823531990443415,
+        "confidence": 0.1520361990950226,
+        "lift": 1.544499557183749
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "coat | black",
+        "support": 0.0036823531990443415,
+        "confidence": 0.03740814963259853,
+        "lift": 1.544499557183749
+      },
+      {
+        "query": "coat | black",
+        "candidate": "pants | black",
+        "support": 0.00688249347916621,
+        "confidence": 0.2841628959276018,
+        "lift": 1.998822664339343
+      },
+      {
+        "query": "pants | black",
+        "candidate": "coat | black",
+        "support": 0.00688249347916621,
+        "confidence": 0.04841196423065064,
+        "lift": 1.998822664339343
+      },
+      {
+        "query": "pants | black",
+        "candidate": "coat | dark gray",
+        "support": 0.00252065843982202,
+        "confidence": 0.017730496453900714,
+        "lift": 1.5830106452374018
+      },
+      {
+        "query": "coat | dark gray",
+        "candidate": "pants | black",
+        "support": 0.00252065843982202,
+        "confidence": 0.22504892367906068,
+        "lift": 1.5830106452374015
+      },
+      {
+        "query": "pants | black",
+        "candidate": "shirt, blouse | white",
+        "support": 0.02246673826797887,
+        "confidence": 0.1580326857847672,
+        "lift": 3.952809881336861
+      },
+      {
+        "query": "shirt, blouse | white",
+        "candidate": "pants | black",
+        "support": 0.02246673826797887,
+        "confidence": 0.5619517543859649,
+        "lift": 3.9528098813368606
+      },
+      {
+        "query": "shirt, blouse | white",
+        "candidate": "jacket | black",
+        "support": 0.015102031869890188,
+        "confidence": 0.37774122807017546,
+        "lift": 5.367078183819874
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "shirt, blouse | white",
+        "support": 0.015102031869890188,
+        "confidence": 0.2145748987854251,
+        "lift": 5.367078183819874
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "shirt, blouse | white",
+        "support": 0.0030686276658702847,
+        "confidence": 0.0701051577366049,
+        "lift": 1.7535129448558804
+      },
+      {
+        "query": "shirt, blouse | white",
+        "candidate": "pants | dark gray",
+        "support": 0.0030686276658702847,
+        "confidence": 0.07675438596491228,
+        "lift": 1.7535129448558802
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "shirt, blouse | white",
+        "support": 0.00618109286982443,
+        "confidence": 0.17482951022938623,
+        "lift": 4.372942294514961
+      },
+      {
+        "query": "shirt, blouse | white",
+        "candidate": "jacket | dark gray",
+        "support": 0.00618109286982443,
+        "confidence": 0.15460526315789475,
+        "lift": 4.372942294514961
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.0038138658132959254,
+        "confidence": 0.1078735275883447,
+        "lift": 1.095861489459597
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "jacket | dark gray",
+        "support": 0.0038138658132959254,
+        "confidence": 0.038744154976619906,
+        "lift": 1.095861489459597
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "jacket | dark gray",
+        "support": 0.002345308287486575,
+        "confidence": 0.04276578737010392,
+        "lift": 1.2096116039592382
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.002345308287486575,
+        "confidence": 0.06633601983880967,
+        "lift": 1.2096116039592382
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "pants | dark gray",
+        "support": 0.006115336562698638,
+        "confidence": 0.17296962182269063,
+        "lift": 3.951623964154539
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "jacket | dark gray",
+        "support": 0.006115336562698638,
+        "confidence": 0.13970956434651977,
+        "lift": 3.951623964154539
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | dark gray",
+        "support": 0.002126120597067269,
+        "confidence": 0.06013639181649102,
+        "lift": 1.5318830842232103
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | dark gray",
+        "candidate": "jacket | dark gray",
+        "support": 0.002126120597067269,
+        "confidence": 0.05415968732551648,
+        "lift": 1.5318830842232105
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "pants | black",
+        "support": 0.013677311882164698,
+        "confidence": 0.38685678859268446,
+        "lift": 2.721179041930935
+      },
+      {
+        "query": "pants | black",
+        "candidate": "jacket | dark gray",
+        "support": 0.013677311882164698,
+        "confidence": 0.0962072155411656,
+        "lift": 2.721179041930935
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | light gray",
+        "candidate": "pants | black",
+        "support": 0.010411415294917037,
+        "confidence": 0.19701368726669433,
+        "lift": 1.3858087348394073
+      },
+      {
+        "query": "pants | black",
+        "candidate": "top, t-shirt, sweatshirt | light gray",
+        "support": 0.010411415294917037,
+        "confidence": 0.07323465926611164,
+        "lift": 1.3858087348394075
+      },
+      {
+        "query": "pants | black",
+        "candidate": "top, t-shirt, sweatshirt | gray",
+        "support": 0.0056331236437761655,
+        "confidence": 0.03962380511871724,
+        "lift": 1.3490722842770424
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | gray",
+        "candidate": "pants | black",
+        "support": 0.0056331236437761655,
+        "confidence": 0.1917910447761194,
+        "lift": 1.3490722842770424
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | gray",
+        "support": 0.0024110645946123664,
+        "confidence": 0.055082623935903845,
+        "lift": 1.8753989192744336
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | gray",
+        "candidate": "pants | dark gray",
+        "support": 0.0024110645946123664,
+        "confidence": 0.08208955223880596,
+        "lift": 1.8753989192744336
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "jacket | black",
+        "support": 0.009600420840365605,
+        "confidence": 0.09752839011356046,
+        "lift": 1.385717141747421
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.009600420840365605,
+        "confidence": 0.13640610401744005,
+        "lift": 1.385717141747421
+      },
+      {
+        "query": "pants | black",
+        "candidate": "jacket | black",
+        "support": 0.03699888214277886,
+        "confidence": 0.26025285229725564,
+        "lift": 3.6977626534904062
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "pants | black",
+        "support": 0.03699888214277886,
+        "confidence": 0.5256929305512301,
+        "lift": 3.6977626534904062
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "pants | black",
+        "support": 0.009994958683120355,
+        "confidence": 0.18225419664268586,
+        "lift": 1.2819893946082728
+      },
+      {
+        "query": "pants | black",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.009994958683120355,
+        "confidence": 0.07030527289546717,
+        "lift": 1.281989394608273
+      },
+      {
+        "query": "pants | black",
+        "candidate": "shirt, blouse | black",
+        "support": 0.007627731626591851,
+        "confidence": 0.053654024051803896,
+        "lift": 3.0868317015327227
+      },
+      {
+        "query": "shirt, blouse | black",
+        "candidate": "pants | black",
+        "support": 0.007627731626591851,
+        "confidence": 0.43883984867591425,
+        "lift": 3.0868317015327222
+      },
+      {
+        "query": "shirt, blouse | black",
+        "candidate": "jacket | black",
+        "support": 0.0033974092014992436,
+        "confidence": 0.19546027742749053,
+        "lift": 2.7771673114526316
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "shirt, blouse | black",
+        "support": 0.0033974092014992436,
+        "confidence": 0.048271566490189974,
+        "lift": 2.777167311452632
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | light gray",
+        "candidate": "pants | dark gray",
+        "support": 0.003945378427547509,
+        "confidence": 0.07465781833264205,
+        "lift": 1.7056152457637097
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | light gray",
+        "support": 0.003945378427547509,
+        "confidence": 0.0901352028042063,
+        "lift": 1.7056152457637097
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "jacket | black",
+        "support": 0.003375490432457313,
+        "confidence": 0.0771156735102654,
+        "lift": 1.0956861951288814
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "pants | dark gray",
+        "support": 0.003375490432457313,
+        "confidence": 0.04796013702896294,
+        "lift": 1.0956861951288814
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "pants | dark gray",
+        "support": 0.003901540889463648,
+        "confidence": 0.07114308553157474,
+        "lift": 1.6253184733134873
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.003901540889463648,
+        "confidence": 0.08913370055082623,
+        "lift": 1.6253184733134873
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.006115336562698638,
+        "confidence": 0.13970956434651977,
+        "lift": 1.419276208902532
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "pants | dark gray",
+        "support": 0.006115336562698638,
+        "confidence": 0.06212424849699399,
+        "lift": 1.4192762089025321
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | dark gray",
+        "support": 0.004537185191679635,
+        "confidence": 0.10365548322483722,
+        "lift": 2.640465723711194
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | dark gray",
+        "candidate": "pants | dark gray",
+        "support": 0.004537185191679635,
+        "confidence": 0.11557788944723617,
+        "lift": 2.6404657237111944
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | dark gray",
+        "candidate": "pants | black",
+        "support": 0.008175700852640116,
+        "confidence": 0.2082635399218314,
+        "lift": 1.4649410240292497
+      },
+      {
+        "query": "pants | black",
+        "candidate": "top, t-shirt, sweatshirt | dark gray",
+        "support": 0.008175700852640116,
+        "confidence": 0.05750847980265188,
+        "lift": 1.4649410240292497
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | dark gray",
+        "candidate": "skirt | black",
+        "support": 0.0024110645946123664,
+        "confidence": 0.0614182021217197,
+        "lift": 1.5429970459246793
+      },
+      {
+        "query": "skirt | black",
+        "candidate": "top, t-shirt, sweatshirt | dark gray",
+        "support": 0.0024110645946123664,
+        "confidence": 0.060572687224669595,
+        "lift": 1.5429970459246793
+      },
+      {
+        "query": "shirt, blouse | light gray",
+        "candidate": "jacket | black",
+        "support": 0.0052605045700633455,
+        "confidence": 0.21257750221434898,
+        "lift": 3.0203747690829164
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "shirt, blouse | light gray",
+        "support": 0.0052605045700633455,
+        "confidence": 0.0747430706944877,
+        "lift": 3.0203747690829164
+      },
+      {
+        "query": "shirt, blouse | light gray",
+        "candidate": "pants | dark gray",
+        "support": 0.0024110645946123664,
+        "confidence": 0.0974313551815766,
+        "lift": 2.2258942000245714
+      },
+      {
+        "query": "pants | dark gray",
+        "candidate": "shirt, blouse | light gray",
+        "support": 0.0024110645946123664,
+        "confidence": 0.055082623935903845,
+        "lift": 2.2258942000245714
+      },
+      {
+        "query": "shirt, blouse | light gray",
+        "candidate": "pants | black",
+        "support": 0.00870175130964645,
+        "confidence": 0.3516386182462356,
+        "lift": 2.473451847093433
+      },
+      {
+        "query": "pants | black",
+        "candidate": "shirt, blouse | light gray",
+        "support": 0.00870175130964645,
+        "confidence": 0.06120875732346594,
+        "lift": 2.473451847093434
+      },
+      {
+        "query": "jacket | dark gray",
+        "candidate": "shirt, blouse | light gray",
+        "support": 0.002345308287486575,
+        "confidence": 0.06633601983880967,
+        "lift": 2.680645024894609
+      },
+      {
+        "query": "shirt, blouse | light gray",
+        "candidate": "jacket | dark gray",
+        "support": 0.002345308287486575,
+        "confidence": 0.09477413640389726,
+        "lift": 2.680645024894609
+      },
+      {
+        "query": "pants | black",
+        "candidate": "shirt, blouse | dark gray",
+        "support": 0.004515266422637705,
+        "confidence": 0.03176071538698736,
+        "lift": 2.4353262489084444
+      },
+      {
+        "query": "shirt, blouse | dark gray",
+        "candidate": "pants | black",
+        "support": 0.004515266422637705,
+        "confidence": 0.346218487394958,
+        "lift": 2.435326248908444
+      },
+      {
+        "query": "pants | navy",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.0020165267518576155,
+        "confidence": 0.10672853828306263,
+        "lift": 1.0842298156508943
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "pants | navy",
+        "support": 0.0020165267518576155,
+        "confidence": 0.02048541527499443,
+        "lift": 1.0842298156508943
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "pants | navy",
+        "support": 0.0020822830589834074,
+        "confidence": 0.03796962430055955,
+        "lift": 2.0096150457823994
+      },
+      {
+        "query": "pants | navy",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.0020822830589834074,
+        "confidence": 0.11020881670533643,
+        "lift": 2.0096150457824
+      },
+      {
+        "query": "pants | navy",
+        "candidate": "jacket | navy",
+        "support": 0.002235714442276922,
+        "confidence": 0.11832946635730858,
+        "lift": 12.325445761688332
+      },
+      {
+        "query": "jacket | navy",
+        "candidate": "pants | navy",
+        "support": 0.002235714442276922,
+        "confidence": 0.2328767123287671,
+        "lift": 12.32544576168833
+      },
+      {
+        "query": "pants | black",
+        "candidate": "jacket | navy",
+        "support": 0.002104201828025338,
+        "confidence": 0.014801110083256247,
+        "lift": 1.5417147153616433
+      },
+      {
+        "query": "jacket | navy",
+        "candidate": "pants | black",
+        "support": 0.002104201828025338,
+        "confidence": 0.2191780821917808,
+        "lift": 1.541714715361643
+      },
+      {
+        "query": "pants | gray",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.002564495977905881,
+        "confidence": 0.12607758620689655,
+        "lift": 1.2807921878239237
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "pants | gray",
+        "support": 0.002564495977905881,
+        "confidence": 0.026052104208416832,
+        "lift": 1.2807921878239237
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "pants | gray",
+        "support": 0.00216995813515113,
+        "confidence": 0.039568345323741004,
+        "lift": 1.945287304639047
+      },
+      {
+        "query": "pants | gray",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.00216995813515113,
+        "confidence": 0.10668103448275862,
+        "lift": 1.9452873046390473
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | light gray",
+        "candidate": "pants | gray",
+        "support": 0.00216995813515113,
+        "confidence": 0.04106180008295313,
+        "lift": 2.0187095961040633
+      },
+      {
+        "query": "pants | gray",
+        "candidate": "top, t-shirt, sweatshirt | light gray",
+        "support": 0.00216995813515113,
+        "confidence": 0.10668103448275862,
+        "lift": 2.0187095961040633
+      },
+      {
+        "query": "shirt, blouse | gray",
+        "candidate": "pants | black",
+        "support": 0.0024768209017381583,
+        "confidence": 0.19250425894378195,
+        "lift": 1.3540890850743392
+      },
+      {
+        "query": "pants | black",
+        "candidate": "shirt, blouse | gray",
+        "support": 0.0024768209017381583,
+        "confidence": 0.017422139993832873,
+        "lift": 1.3540890850743394
+      },
+      {
+        "query": "pants | black",
+        "candidate": "vest | black",
+        "support": 0.0031343839729960766,
+        "confidence": 0.02204748689485045,
+        "lift": 4.055937478240976
+      },
+      {
+        "query": "vest | black",
+        "candidate": "pants | black",
+        "support": 0.0031343839729960766,
+        "confidence": 0.5766129032258064,
+        "lift": 4.055937478240976
+      },
+      {
+        "query": "vest | black",
+        "candidate": "jacket | black",
+        "support": 0.002104201828025338,
+        "confidence": 0.3870967741935483,
+        "lift": 5.5000050230558255
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "vest | black",
+        "support": 0.002104201828025338,
+        "confidence": 0.02989722827779508,
+        "lift": 5.500005023055826
+      },
+      {
+        "query": "jacket | gray",
+        "candidate": "pants | black",
+        "support": 0.002937115051618701,
+        "confidence": 0.22750424448217318,
+        "lift": 1.6002815519596343
+      },
+      {
+        "query": "pants | black",
+        "candidate": "jacket | gray",
+        "support": 0.002937115051618701,
+        "confidence": 0.020659882824545176,
+        "lift": 1.6002815519596343
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "shorts | black",
+        "support": 0.003835784582337856,
+        "confidence": 0.0389668225339568,
+        "lift": 2.472577669633812
+      },
+      {
+        "query": "shorts | black",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.003835784582337856,
+        "confidence": 0.24339360222531292,
+        "lift": 2.472577669633812
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "skirt | black",
+        "support": 0.011682703899349013,
+        "confidence": 0.11868180806056558,
+        "lift": 2.981619013847568
+      },
+      {
+        "query": "skirt | black",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.011682703899349013,
+        "confidence": 0.2935022026431718,
+        "lift": 2.981619013847568
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | light gray",
+        "candidate": "skirt | black",
+        "support": 0.003331652894373452,
+        "confidence": 0.06304437992534218,
+        "lift": 1.5838511813512588
+      },
+      {
+        "query": "skirt | black",
+        "candidate": "top, t-shirt, sweatshirt | light gray",
+        "support": 0.003331652894373452,
+        "confidence": 0.08370044052863436,
+        "lift": 1.583851181351259
+      },
+      {
+        "query": "skirt | black",
+        "candidate": "jacket | black",
+        "support": 0.00398921596563137,
+        "confidence": 0.10022026431718062,
+        "lift": 1.4239642226542297
+      },
+      {
+        "query": "jacket | black",
+        "candidate": "skirt | black",
+        "support": 0.00398921596563137,
+        "confidence": 0.05668016194331984,
+        "lift": 1.4239642226542295
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "skirt | black",
+        "support": 0.0038138658132959254,
+        "confidence": 0.06954436450839328,
+        "lift": 1.7471489768537591
+      },
+      {
+        "query": "skirt | black",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.0038138658132959254,
+        "confidence": 0.09581497797356828,
+        "lift": 1.7471489768537591
+      },
+      {
+        "query": "skirt | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | dark gray",
+        "support": 0.002389145825570436,
+        "confidence": 0.1591240875912409,
+        "lift": 4.053444024665094
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | dark gray",
+        "candidate": "skirt | dark gray",
+        "support": 0.002389145825570436,
+        "confidence": 0.060859854829704074,
+        "lift": 4.053444024665094
+      },
+      {
+        "query": "skirt | dark gray",
+        "candidate": "top, t-shirt, sweatshirt | black",
+        "support": 0.0025425772088639503,
+        "confidence": 0.16934306569343066,
+        "lift": 1.7203158953755038
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | black",
+        "candidate": "skirt | dark gray",
+        "support": 0.0025425772088639503,
+        "confidence": 0.025829436651079937,
+        "lift": 1.7203158953755038
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | light gray",
+        "candidate": "skirt | light gray",
+        "support": 0.0020165267518576155,
+        "confidence": 0.03815844048112816,
+        "lift": 3.9565966592511597
+      },
+      {
+        "query": "skirt | light gray",
+        "candidate": "top, t-shirt, sweatshirt | light gray",
+        "support": 0.0020165267518576155,
+        "confidence": 0.20909090909090908,
+        "lift": 3.956596659251159
+      },
+      {
+        "query": "top, t-shirt, sweatshirt | white",
+        "candidate": "skirt | white",
+        "support": 0.0023233895184446443,
+        "confidence": 0.042366107114308556,
+        "lift": 4.93078802264311
+      },
+      {
+        "query": "skirt | white",
+        "candidate": "top, t-shirt, sweatshirt | white",
+        "support": 0.0023233895184446443,
+        "confidence": 0.27040816326530615,
+        "lift": 4.93078802264311
+      }
+    ]
+  }
+}

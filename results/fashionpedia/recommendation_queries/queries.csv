@@ -1,0 +1,13 @@
+crop,group,reference_category,source_image,image_id,annotation_id,bbox_xywh
+01_top.png,top,"shirt, blouse",data/validate/images/test/9ad95d2490271aec9728b86fee44ccfc.jpg,12776,8552,"[184.0, 205.0, 268.0, 302.0]"
+02_top.png,top,"top, t-shirt, sweatshirt",data/validate/images/test/13bd73c2068bc2705f3a0b65e425b965.jpg,16953,1645,"[220.0, 243.0, 300.0, 478.0]"
+03_bottom.png,bottom,pants,data/validate/images/test/c49c54015b966bc7220c18569088e5ea.jpg,15461,331,"[141.0, 490.0, 378.0, 312.0]"
+04_bottom.png,bottom,skirt,data/validate/images/test/00a1940434d687a785be0acf2b0fbff3.jpg,9873,6132,"[239.0, 417.0, 189.0, 313.0]"
+05_dress.png,dress,dress,data/validate/images/test/f4d657db6102c49c49b84840ab166ac0.jpg,18701,3234,"[214.0, 271.0, 205.0, 618.0]"
+06_dress.png,dress,dress,data/validate/images/test/63428001d1dead4d5afcbabfc9777c67.jpg,17108,2978,"[156.0, 243.0, 327.0, 537.0]"
+07_outerwear.png,outerwear,jacket,data/validate/images/test/b5afca4e7afe32cd8d4e7ba62da456bd.jpg,17356,1942,"[227.0, 268.0, 370.0, 663.0]"
+08_outerwear.png,outerwear,coat,data/validate/images/test/3c77bfcabe3495c954793a8f4696be5f.jpg,16673,1376,"[143.0, 180.0, 199.0, 316.0]"
+09_top.png,top,sweater,data/validate/images/test/a07d21ff7436ded273fe71af64d05baf.jpg,12423,8279,"[184.0, 185.0, 284.0, 355.0]"
+10_top.png,top,"shirt, blouse",data/validate/images/test/eb920929bad2610918b0ca9e8236d058.jpg,15840,671,"[196.0, 225.0, 256.0, 314.0]"
+11_bottom.png,bottom,shorts,data/validate/images/test/6612b7476f511c5cd1eb1086f2b7ba39.jpg,17759,2281,"[183.0, 679.0, 259.0, 313.0]"
+12_bottom.png,bottom,skirt,data/validate/images/test/52a6dcf5c19a6f0f6033ebc8dd9f3078.jpg,13283,8913,"[200.0, 672.0, 295.0, 274.0]"
