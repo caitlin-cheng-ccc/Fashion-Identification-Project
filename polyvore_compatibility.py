@@ -1,8 +1,5 @@
-"""Inference for Vasileva et al., Learning Type-Aware Embeddings (ECCV 2018).
+# This is a reproduction of someone else's work!
 
-The image backbone and diagonal projection reproduce the authors' evaluation
-path using torchvision and batched PyTorch operations.
-"""
 import torch
 from torch import nn
 from torch.nn import functional as F
